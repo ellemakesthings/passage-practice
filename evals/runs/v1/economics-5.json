@@ -1,0 +1,122 @@
+{
+  "id": "economics-5",
+  "subject": "Economics",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 6991,
+  "gen_cost_usd": 0.012368800000000001,
+  "output": {
+    "questions": [
+      {
+        "stem": "According to the passage, what defines a fixed cost?",
+        "options": [
+          "An expenditure that changes in proportion to the level of production",
+          "An expenditure that does not change regardless of the level of production",
+          "An expenditure that applies only to capital purchased with loans",
+          "An expenditure that disappears when a firm stops advertising"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage defines fixed costs as expenditures that stay the same regardless of production level.",
+        "source_quote": "Because fixed inputs do not change in the short run, fixed costs are expenditures that do not change regardless of the level of production."
+      },
+      {
+        "stem": "Why does the passage say factory rent is a fixed cost?",
+        "options": [
+          "Rent rises each time more units are produced",
+          "Rent is paid only when the factory is idle",
+          "Once the lease is signed, rent stays the same regardless of output until the lease expires",
+          "Rent is always lower than variable costs"
+        ],
+        "correct_index": 2,
+        "explanation": "The lease example shows rent is constant regardless of output until the lease expires.",
+        "source_quote": "Once you sign the lease, the rent is the same regardless of how much you produce, at least until the lease expires."
+      },
+      {
+        "stem": "Which of the following is given in the passage as an example of a fixed cost?",
+        "options": [
+          "Advertising to popularize a brand name",
+          "Wages paid per unit produced",
+          "Raw materials used in each product",
+          "Daily truck rental fees that depend on the number of moves"
+        ],
+        "correct_index": 0,
+        "explanation": "Advertising is listed among the forms fixed costs can take.",
+        "source_quote": "Fixed costs can take many other forms: for example, the cost of machinery or equipment to produce the product, research and development costs to develop new products, even an expense like advertising to popularize a brand name."
+      },
+      {
+        "stem": "Why can a local moving and hauling business have almost no fixed costs, unlike a computer chip manufacturer?",
+        "options": [
+          "It produces more output than a chip manufacturer",
+          "It can rent trucks by the day only when needed instead of owning expensive capital",
+          "It does not pay any rent or wages",
+          "Moving businesses are not affected by the short run"
+        ],
+        "correct_index": 1,
+        "explanation": "Renting trucks daily as needed avoids large fixed capital outlays, unlike an expensive chip factory.",
+        "source_quote": "The amount of fixed costs varies according to the specific line of business: for instance, manufacturing computer chips requires an expensive factory, but a local moving and hauling business can get by with almost no fixed costs at all if it rents trucks by the day when needed."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "According to the passage, what defines a fixed cost?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Straightforward; distractors C and D are fairly implausible."
+    },
+    {
+      "stem": "Why does the passage say factory rent is a fixed cost?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Correct option is longest and echoes passage; distractors weak."
+    },
+    {
+      "stem": "Which of the following is given in the passage as an example of a fixed cost?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Distractors are variable-cost items; reasonably plausible but clearly not fixed."
+    },
+    {
+      "stem": "Why can a local moving and hauling business have almost no fixed costs, unlike a computer chip manufacturer?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Correct answer is clearly stated in passage; distractors are weak."
+    }
+  ]
+}

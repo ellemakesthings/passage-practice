@@ -1,0 +1,122 @@
+{
+  "id": "biology-1",
+  "subject": "Biology",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 8029,
+  "gen_cost_usd": 0.0141224,
+  "output": {
+    "questions": [
+      {
+        "stem": "Which description best fits a hypothesis as the term is used here?",
+        "options": [
+          "A repeated experiment that confirms a result",
+          "A established fact drawn from many observations",
+          "A testable proposed explanation for an event",
+          "A step that defines which disciplines count as science"
+        ],
+        "correct_index": 2,
+        "explanation": "A hypothesis is a suggested, testable explanation; the distractors confuse it with experiments, established fact, or a definition of science.",
+        "source_quote": "A hypothesis is a suggested explanation for an event, which one can test."
+      },
+      {
+        "stem": "Why is the scientific method harder to apply in geology than in chemistry?",
+        "options": [
+          "Geological events are difficult to reproduce in repeated experiments",
+          "Geology lacks hypotheses that can be stated clearly",
+          "Chemistry is considered more important than geology",
+          "Geologists do not use any testing of explanations"
+        ],
+        "correct_index": 0,
+        "explanation": "The method relies on repeatable experiments, which are harder in fields like geology; the tempting distractor wrongly says hypotheses are absent there.",
+        "source_quote": "the scientific method becomes less applicable as repeating experiments becomes more difficult."
+      },
+      {
+        "stem": "A researcher says, \"Any field that cannot use the scientific method easily is not really science.\" How does the passage's reasoning respond to this claim?",
+        "options": [
+          "It supports the claim, since repeatable experiments define science",
+          "It supports the claim for psychology but not for archaeology",
+          "It rejects the claim, since physics also struggles with repeating experiments",
+          "It rejects the claim, since the method alone cannot settle what science is"
+        ],
+        "correct_index": 3,
+        "explanation": "The method is inherent to science yet inadequate to define it; physics is said to be easy to apply, so the last option is wrong.",
+        "source_quote": "Although using the scientific method is inherent to science, it is inadequate in determining what science is."
+      },
+      {
+        "stem": "A team wants to test a hypothesis about why a metal dissolves faster in one acid than another. How would the described method fit this case?",
+        "options": [
+          "It would fit poorly, because chemistry resists repeated experiments",
+          "It would fit well, because the trials can be repeated under the same conditions",
+          "It would not apply, because the explanation cannot be tested",
+          "It would apply only after the team first defines what science is"
+        ],
+        "correct_index": 1,
+        "explanation": "Chemistry is named as a field where the method is easy to apply because experiments can be repeated; the first option reverses this.",
+        "source_quote": "it is relatively easy to apply the scientific method to disciplines such as physics and chemistry"
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "Which description best fits a hypothesis as the term is used here?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Option B has a grammar slip (\"A established\"), but the answer is clear."
+    },
+    {
+      "stem": "Why is the scientific method harder to apply in geology than in chemistry?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "The passage lists geology as hard because experiments are difficult to repeat. Chemistry is only said to be easier."
+    },
+    {
+      "stem": "A researcher says, \"Any field that cannot use the scientific method easily is not really science.\" How does the passage's reasoning respond to this claim?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "The passage says the method is inadequate for determining what science is. Option C is false because the passage says physics is easy to test."
+    },
+    {
+      "stem": "A team wants to test a hypothesis about why a metal dissolves faster in one acid than another. How would the described method fit this case?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "This requires a mild inference. The passage says the method is easy to apply in chemistry, and B adds the detail about repeating trials under the same conditions."
+    }
+  ]
+}

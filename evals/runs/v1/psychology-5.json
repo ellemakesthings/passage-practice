@@ -1,0 +1,122 @@
+{
+  "id": "psychology-5",
+  "subject": "Psychology",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 5710,
+  "gen_cost_usd": 0.0112228,
+  "output": {
+    "questions": [
+      {
+        "stem": "What do birds building nests, infants suckling, and spiders spinning webs have in common, according to the passage?",
+        "options": [
+          "They are all learned behaviors",
+          "They are all unlearned behaviors",
+          "They are all reflexes only",
+          "They all require higher brain centers"
+        ],
+        "correct_index": 1,
+        "source_quote": "They all are unlearned behaviors.",
+        "explanation": "The passage states these seemingly unrelated behaviors are all unlearned."
+      },
+      {
+        "stem": "Which best describes a reflex?",
+        "options": [
+          "A complex behavior pattern involving the whole organism",
+          "A behavior triggered by maturation or the change of seasons",
+          "A motor or neural reaction to a specific environmental stimulus",
+          "A behavior acquired through experience"
+        ],
+        "correct_index": 2,
+        "source_quote": "Reflexes are a motor or neural reaction to a specific stimulus in the environment.",
+        "explanation": "This is the passage's definition of a reflex."
+      },
+      {
+        "stem": "Which of the following is an example of a reflex rather than an instinct?",
+        "options": [
+          "Salmon swimming upstream to spawn",
+          "Contraction of the pupil in bright light",
+          "Birds migrating in winter",
+          "Sexual activity"
+        ],
+        "correct_index": 1,
+        "source_quote": "involve the activity of specific body parts and systems (e.g., the knee-jerk reflex and the contraction of the pupil in bright light)",
+        "explanation": "Pupil contraction is given as a reflex example; the others are whole-organism instincts."
+      },
+      {
+        "stem": "How do instincts differ from reflexes?",
+        "options": [
+          "Instincts are learned, while reflexes are innate",
+          "Instincts involve more primitive centers such as the spinal cord",
+          "Instincts are simpler and involve specific body parts",
+          "Instincts are more complex, are triggered by a broader range of events, and involve higher brain centers"
+        ],
+        "correct_index": 3,
+        "source_quote": "In contrast, instincts are innate behaviors that are triggered by a broader range of events, such as maturation and the change of seasons.",
+        "explanation": "Instincts are more complex, broadly triggered, and involve higher brain centers, unlike reflexes."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "What do birds building nests, infants suckling, and spiders spinning webs have in common, according to the passage?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Straightforward; the passage states they are unlearned behaviors."
+    },
+    {
+      "stem": "Which best describes a reflex?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Direct from the definition; distractors are instinct features or learning."
+    },
+    {
+      "stem": "Which of the following is an example of a reflex rather than an instinct?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Pupil contraction is named as a reflex; the others are instincts, though salmon spawning is only implied."
+    },
+    {
+      "stem": "How do instincts differ from reflexes?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Correct option is the longest and most complete; the distractors are reversals."
+    }
+  ]
+}

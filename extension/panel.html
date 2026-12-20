@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Passage → Practice</title>
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="mark">P</span><span>Passage <span class="arrow">→</span> Practice</span></div>
+    <a class="settings" href="options.html" target="_blank" title="Settings">Settings</a>
+  </header>
+
+  <main id="app">
+    <section id="empty" class="empty">
+      <h1>Highlight a passage.</h1>
+      <p>Select a paragraph or two on any page, right-click, and choose <b>Make practice questions</b>.</p>
+      <p class="small">Each question comes with an answer key and the exact line it tests, so you can check it before it reaches a student.</p>
+    </section>
+
+    <section id="source" class="source" hidden>
+      <div class="label">Passage <span id="source-title"></span></div>
+      <blockquote id="passage"></blockquote>
+      <button id="toggle-passage" class="link" type="button">Show all</button>
+    </section>
+
+    <div id="status" class="status" hidden></div>
+
+    <ol id="questions" class="questions"></ol>
+  </main>
+
+  <footer id="bar" class="bar" hidden>
+    <span id="tally">0 approved</span>
+    <div class="exports">
+      <button id="copy-md" type="button">Copy Markdown</button>
+      <button id="dl-csv" type="button">CSV</button>
+      <button id="dl-json" type="button">JSON</button>
+    </div>
+  </footer>
+
+  <template id="q-tpl">
+    <li class="q">
+      <div class="q-head">
+        <span class="num"></span>
+        <span class="flags"></span>
+      </div>
+      <div class="view">
+        <p class="stem"></p>
+        <ol class="opts" type="A"></ol>
+        <details class="why">
+          <summary>Answer and source</summary>
+          <p class="expl"></p>
+          <blockquote class="quote"></blockquote>
+        </details>
+      </div>
+      <form class="edit" hidden>
+        <label>Question<textarea name="stem" rows="3"></textarea></label>
+        <fieldset class="edit-opts"><legend>Options (select the correct one)</legend></fieldset>
+        <label>Explanation<textarea name="explanation" rows="2"></textarea></label>
+        <div class="row"><button type="submit" class="primary">Save</button><button type="button" class="cancel">Cancel</button></div>
+      </form>
+      <div class="actions">
+        <button type="button" class="approve">Approve</button>
+        <button type="button" class="do-edit">Edit</button>
+        <button type="button" class="regen">Regenerate</button>
+        <button type="button" class="remove" title="Remove">Remove</button>
+      </div>
+    </li>
+  </template>
+
+  <script type="module" src="panel.js"></script>
+</body>
+</html>

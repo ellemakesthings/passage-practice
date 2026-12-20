@@ -1,0 +1,122 @@
+{
+  "id": "economics-4",
+  "subject": "Economics",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 5844,
+  "gen_cost_usd": 0.0110448,
+  "output": {
+    "questions": [
+      {
+        "stem": "According to the passage, what is the basic idea of elasticity?",
+        "options": [
+          "How a percentage change in one variable causes a percentage change in another variable",
+          "How the price of a product changes when supply increases",
+          "How much total revenue a firm earns at each price",
+          "How consumers' tastes and preferences stay constant over time"
+        ],
+        "correct_index": 0,
+        "explanation": "The passage defines elasticity as how a percentage change in one variable causes a percentage change in another.",
+        "source_quote": "The basic idea of elasticity—how a percentage change in one variable causes a percentage change in another variable—does not just apply to the responsiveness of quantity supplied and quantity demanded to changes in the price of a product."
+      },
+      {
+        "stem": "Which of the following does the passage list as a determinant of quantity demanded in addition to price?",
+        "options": [
+          "The cost of production",
+          "Income",
+          "The number of sellers",
+          "Government subsidies to producers"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage says quantity demanded depends on income, tastes and preferences, and prices of related goods, as well as price.",
+        "source_quote": "Recall that quantity demanded (Qd) depends on income, tastes and preferences, the prices of related goods, and so on, as well as price."
+      },
+      {
+        "stem": "According to the passage, quantity supplied depends on price and on which other factor?",
+        "options": [
+          "Consumer income",
+          "Tastes and preferences",
+          "The cost of production",
+          "Prices of related goods in consumption"
+        ],
+        "correct_index": 2,
+        "explanation": "The passage states quantity supplied depends on factors such as the cost of production, as well as price.",
+        "source_quote": "Similarly, quantity supplied (Qs) depends on factors such as the cost of production, as well as price."
+      },
+      {
+        "stem": "What does the passage conclude about the measurement of elasticity?",
+        "options": [
+          "It can be measured only for the price of a product",
+          "It can be measured only for quantity demanded, not quantity supplied",
+          "It can be measured for any determinant of quantity supplied and quantity demanded",
+          "It can be measured only for income and tastes"
+        ],
+        "correct_index": 2,
+        "explanation": "The passage says elasticity can be measured for any determinant, not just price.",
+        "source_quote": "We can measure elasticity for any determinant of quantity supplied and quantity demanded, not just the price."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "According to the passage, what is the basic idea of elasticity?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Direct restatement; distractors clearly off-topic."
+    },
+    {
+      "stem": "Which of the following does the passage list as a determinant of quantity demanded in addition to price?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Cost of production is a supply factor in the passage, a mild tempting distractor."
+    },
+    {
+      "stem": "According to the passage, quantity supplied depends on price and on which other factor?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Other options are demand determinants from the passage, which is plausible but easily excluded."
+    },
+    {
+      "stem": "What does the passage conclude about the measurement of elasticity?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Wrong options use 'only' and contradict the passage."
+    }
+  ]
+}

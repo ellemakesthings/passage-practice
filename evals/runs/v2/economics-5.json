@@ -1,0 +1,122 @@
+{
+  "id": "economics-5",
+  "subject": "Economics",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 7569,
+  "gen_cost_usd": 0.0127358,
+  "output": {
+    "questions": [
+      {
+        "stem": "A bakery signs a two-year lease on its shop, then doubles the number of loaves it bakes each day. What happens to the rent portion of its costs during the lease?",
+        "options": [
+          "It doubles, because more production uses more of the space.",
+          "It falls per month, because the shop is used more efficiently.",
+          "It stays the same, because the lease fixes it whatever the output.",
+          "It rises only if the bakery hires additional workers."
+        ],
+        "correct_index": 2,
+        "explanation": "Rent is a fixed cost that doesn't vary with output while the lease lasts; the first option confuses fixed with variable costs.",
+        "source_quote": "Once you sign the lease, the rent is the same regardless of how much you produce, at least until the lease expires."
+      },
+      {
+        "stem": "Why are fixed costs described as expenditures that do not change with the level of production?",
+        "options": [
+          "They are tied to inputs that cannot be adjusted in the short run.",
+          "They are paid only after the firm has sold its products.",
+          "They are always small compared with the other costs of the firm.",
+          "They are set by the government rather than by the firm."
+        ],
+        "correct_index": 0,
+        "explanation": "Fixed costs come from fixed inputs, which don't change in the short run; the other options invent unrelated reasons.",
+        "source_quote": "Because fixed inputs do not change in the short run, fixed costs are expenditures that do not change regardless of the level of production."
+      },
+      {
+        "stem": "Which of the following would count as a fixed cost for a firm?",
+        "options": [
+          "Raw materials purchased for each unit produced",
+          "Overtime pay that rises with the number of units made",
+          "Shipping charges paid on each order delivered",
+          "An advertising campaign to build up a brand name"
+        ],
+        "correct_index": 3,
+        "explanation": "Advertising to popularize a brand is listed as a fixed cost; the others rise with output.",
+        "source_quote": "even an expense like advertising to popularize a brand name."
+      },
+      {
+        "stem": "Why can a local moving and hauling company have far lower fixed costs than a computer chip manufacturer?",
+        "options": [
+          "Moving companies produce less output, and fixed costs depend on output.",
+          "The moving company can rent trucks by the day instead of owning equipment.",
+          "Chip makers must pay rent, but moving companies never do.",
+          "Advertising and research are the only fixed costs, and movers skip both."
+        ],
+        "correct_index": 1,
+        "explanation": "Renting trucks only when needed avoids fixed equipment costs; chip making needs an expensive factory.",
+        "source_quote": "manufacturing computer chips requires an expensive factory, but a local moving and hauling business can get by with almost no fixed costs at all if it rents trucks by the day when needed."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "A bakery signs a two-year lease on its shop, then doubles the number of loaves it bakes each day. What happens to the rent portion of its costs during the lease?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Straight application of the lease example; distractors are weak."
+    },
+    {
+      "stem": "Why are fixed costs described as expenditures that do not change with the level of production?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "The passage says fixed inputs don't change in the short run, so A fits. The other options are unsupported."
+    },
+    {
+      "stem": "Which of the following would count as a fixed cost for a firm?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "The passage lists advertising as a fixed cost. The other options are clearly variable costs."
+    },
+    {
+      "stem": "Why can a local moving and hauling company have far lower fixed costs than a computer chip manufacturer?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "The passage says the moving firm rents trucks by the day. The other options are false or overstated."
+    }
+  ]
+}

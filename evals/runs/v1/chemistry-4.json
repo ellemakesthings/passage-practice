@@ -1,0 +1,122 @@
+{
+  "id": "chemistry-4",
+  "subject": "Chemistry",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 6012,
+  "gen_cost_usd": 0.0109108,
+  "output": {
+    "questions": [
+      {
+        "stem": "Why do scientists classify chemical interactions by common patterns of reactivity, according to the passage?",
+        "options": [
+          "Because all chemical reactions are identical",
+          "Because it is convenient or even necessary given the wide range of varied interactions",
+          "Because classification eliminates the need to study individual reactions",
+          "Because humans only fight or communicate"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage says scientists find classification convenient or even necessary given varied interactions.",
+        "source_quote": "Faced with a wide range of varied interactions between chemical substances, scientists have likewise found it convenient (or even necessary) to classify chemical interactions by identifying common patterns of reactivity."
+      },
+      {
+        "stem": "What is the purpose of the human examples (communicating and fighting) in the passage?",
+        "options": [
+          "To show that chemical reactions involve fists and feet",
+          "To serve as an analogy for classifying interactions by common patterns",
+          "To argue that humans are chemical substances",
+          "To define precipitation reactions"
+        ],
+        "correct_index": 1,
+        "explanation": "The human examples are an analogy for classifying chemical interactions by pattern.",
+        "source_quote": "Humans interact with one another in various and complex ways, and we classify these interactions according to common patterns of behavior."
+      },
+      {
+        "stem": "Which set lists the three types of chemical reactions the module introduces?",
+        "options": [
+          "Combustion, decomposition, and synthesis",
+          "Precipitation, acid-base, and oxidation-reduction",
+          "Precipitation, combustion, and acid-base",
+          "Oxidation-reduction, single replacement, and neutralization"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage names precipitation, acid-base, and oxidation-reduction.",
+        "source_quote": "This module will provide an introduction to three of the most prevalent types of chemical reactions: precipitation, acid-base, and oxidation-reduction."
+      },
+      {
+        "stem": "According to the passage, what do we say humans are doing when they exchange information?",
+        "options": [
+          "Fighting",
+          "Reacting",
+          "Communicating",
+          "Precipitating"
+        ],
+        "correct_index": 2,
+        "explanation": "The passage states that exchanging information is called communicating.",
+        "source_quote": "When two humans exchange information, we say they are communicating."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "Why do scientists classify chemical interactions by common patterns of reactivity, according to the passage?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Distractors are obviously wrong."
+    },
+    {
+      "stem": "What is the purpose of the human examples (communicating and fighting) in the passage?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Passage implies analogy; distractors silly."
+    },
+    {
+      "stem": "Which set lists the three types of chemical reactions the module introduces?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Distractors are plausible chemistry types but clearly not listed."
+    },
+    {
+      "stem": "According to the passage, what do we say humans are doing when they exchange information?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Very easy direct recall."
+    }
+  ]
+}

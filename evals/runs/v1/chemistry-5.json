@@ -1,0 +1,122 @@
+{
+  "id": "chemistry-5",
+  "subject": "Chemistry",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 5664,
+  "gen_cost_usd": 0.0107508,
+  "output": {
+    "questions": [
+      {
+        "stem": "According to the passage, what does a wave transport from one point in space to another?",
+        "options": [
+          "Matter",
+          "Energy",
+          "Fans or particles",
+          "Air pressure only"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage defines a wave as an oscillation that can transport energy from one point to another.",
+        "source_quote": "A wave is an oscillation or periodic movement that can transport energy from one point in space to another."
+      },
+      {
+        "stem": "Which example from the passage shows a wave produced by a lightning strike?",
+        "options": [
+          "Ripples on a pond's surface",
+          "Shaking a rope",
+          "Thunder as sound waves",
+          "The stadium wave"
+        ],
+        "correct_index": 2,
+        "explanation": "The passage says the expansion of air from lightning generates sound waves, or thunder.",
+        "source_quote": "the expansion of air that accompanies a lightning strike generates sound waves (thunder) that can travel outward for several miles."
+      },
+      {
+        "stem": "What happens to the matter (rope, water, or air) as a wave passes through it?",
+        "options": [
+          "It travels with the wave to the destination",
+          "It is used up by the wave",
+          "It remains essentially in place",
+          "It turns into kinetic energy permanently"
+        ],
+        "correct_index": 2,
+        "explanation": "The passage states that energy moves through matter while the matter stays essentially in place.",
+        "source_quote": "In each of these cases, kinetic energy is transferred through matter (the rope, water, or air) while the matter remains essentially in place."
+      },
+      {
+        "stem": "In the stadium analogy, what do the fans represent?",
+        "options": [
+          "The energy that travels around the stadium",
+          "The matter that moves up and down but stays in place",
+          "The source of the wave's sound",
+          "The path the wave follows around the stadium"
+        ],
+        "correct_index": 1,
+        "explanation": "The fans stand and sit but do not travel with the wave, like matter that stays in place while energy moves on.",
+        "source_quote": "While this wave can quickly encircle a large stadium in a few seconds, none of the fans actually travel with the wave-they all stay in or above their seats."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "According to the passage, what does a wave transport from one point in space to another?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Clear from the definition; 'Air pressure only' is weak."
+    },
+    {
+      "stem": "Which example from the passage shows a wave produced by a lightning strike?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Other options are other examples in the passage, which is fine but easy."
+    },
+    {
+      "stem": "What happens to the matter (rope, water, or air) as a wave passes through it?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Passage says matter remains essentially in place; distractors are fairly weak."
+    },
+    {
+      "stem": "In the stadium analogy, what do the fans represent?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Fans stay in place, standing and sitting; 'moves up and down' is slightly loose but fine."
+    }
+  ]
+}

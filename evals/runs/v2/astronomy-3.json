@@ -1,0 +1,122 @@
+{
+  "id": "astronomy-3",
+  "subject": "Astronomy",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 7979,
+  "gen_cost_usd": 0.0137598,
+  "output": {
+    "questions": [
+      {
+        "stem": "What did Brahe's long series of observations at Hven reveal about the existing planetary tables?",
+        "options": [
+          "Planetary positions matched the published tables, confirming Ptolemy's model.",
+          "The Sun and Moon moved too irregularly to be tabulated at all.",
+          "The tables were accurate for planets but wrong for the Moon.",
+          "Actual planetary positions differed from those the Ptolemy-based tables predicted."
+        ],
+        "correct_index": 3,
+        "explanation": "Brahe found the planets' positions departed from the Ptolemaic tables; the second option reverses this finding.",
+        "source_quote": "His extensive and precise observations enabled him to note that the positions of the planets varied from those given in published tables, which were based on the work of Ptolemy."
+      },
+      {
+        "stem": "Why did Brahe's data not lead him to a better model of planetary motion himself?",
+        "options": [
+          "He lacked the ability to analyze the data, and his personality made matters worse.",
+          "His observations were too imprecise to reveal any patterns in planetary positions.",
+          "He devoted his observations to the Sun and Moon and neglected the planets.",
+          "He accepted Ptolemy's tables and saw no reason to improve on them."
+        ],
+        "correct_index": 0,
+        "explanation": "The text says he couldn't analyze the data; the first option is wrong because his data were precise and valuable.",
+        "source_quote": "These data were extremely valuable, but Brahe didn’t have the ability to analyze them and develop a better model than what Ptolemy had published."
+      },
+      {
+        "stem": "What chain of events led Brahe to leave Denmark?",
+        "options": [
+          "Kepler invited him to Prague, so he left his patron's court.",
+          "His patron died, and with enemies among officials he had no political support.",
+          "Government officials who admired him forced him to take a post abroad.",
+          "He finished his observations at Hven and sought a place to analyze them."
+        ],
+        "correct_index": 1,
+        "explanation": "Frederick II's death removed his political base; the Kepler option reverses the order, since Kepler came after Prague.",
+        "source_quote": "When his patron, Frederick II, died in 1597, Brahe lost his political base and decided to leave Denmark."
+      },
+      {
+        "stem": "Which description best fits Brahe's relationship with Kepler?",
+        "options": [
+          "Kepler was Brahe's patron and gave him a post at the court of Bohemia.",
+          "Brahe trained Kepler at Hven during years of continuous observation.",
+          "Brahe found Kepler in Prague to help analyze the planetary data, shortly before Brahe died.",
+          "Kepler and Brahe worked together for almost 20 years on the Ptolemaic tables."
+        ],
+        "correct_index": 2,
+        "explanation": "Brahe found Kepler in Prague the year before his death; the Hven option misplaces the timing and location.",
+        "source_quote": "There, in the year before his death, Brahe found a most able young mathematician, Johannes Kepler, to assist him in analyzing his extensive planetary data."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "What did Brahe's long series of observations at Hven reveal about the existing planetary tables?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Clear from passage; distractors are easy to dismiss."
+    },
+    {
+      "stem": "Why did Brahe's data not lead him to a better model of planetary motion himself?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Passage says he lacked ability to analyze and was further inhibited by his personality; distractors contradict the passage."
+    },
+    {
+      "stem": "What chain of events led Brahe to leave Denmark?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Fine; passage links patron's death, enemies, and loss of political base."
+    },
+    {
+      "stem": "Which description best fits Brahe's relationship with Kepler?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Passage says in the year before his death Brahe found Kepler at Prague; 'found' is slightly ambiguous but fine."
+    }
+  ]
+}

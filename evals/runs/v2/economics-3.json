@@ -1,0 +1,122 @@
+{
+  "id": "economics-3",
+  "subject": "Economics",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 7839,
+  "gen_cost_usd": 0.0126898,
+  "output": {
+    "questions": [
+      {
+        "stem": "At a salary of $90,000, 45,000 people want to work as nurses but employers want to hire 40,000. What does this situation create in the labor market?",
+        "options": [
+          "A surplus of labor, since more people seek jobs than employers want to fill",
+          "A shortage of labor, since employers cannot find enough nurses",
+          "An equilibrium, since both groups are active at that salary",
+          "A surplus of jobs, since employers have more openings than applicants"
+        ],
+        "correct_index": 0,
+        "explanation": "Quantity supplied exceeds quantity demanded, so labor is in excess supply; the shortage option reverses this.",
+        "source_quote": "At that above-equilibrium salary, excess supply or a surplus results."
+      },
+      {
+        "stem": "Why do nurses' salaries tend to fall when they start above the equilibrium level?",
+        "options": [
+          "Nurses choose to accept less pay once they see the surplus",
+          "Employers hire fewer nurses, which directly lowers the salary",
+          "Employers face many applicants per opening, so they can offer lower wages",
+          "The government lowers salaries when too many people seek work"
+        ],
+        "correct_index": 2,
+        "explanation": "Abundant applicants give employers an incentive to offer less; the tempting option about hiring fewer nurses is a result, not the mechanism described.",
+        "source_quote": "In a situation of excess supply in the labor market, with many applicants for every job opening, employers will have an incentive to offer lower wages than they otherwise would have."
+      },
+      {
+        "stem": "Suppose a city's nurse salary is set below equilibrium. Using the logic of the example of an above-equilibrium salary, what would you expect?",
+        "options": [
+          "Employers would have many applicants and cut pay further",
+          "Employers would want more nurses than are available, pushing pay upward",
+          "Salaries would stay put because the market is already balanced",
+          "More people would want nursing jobs, which would push pay down"
+        ],
+        "correct_index": 1,
+        "explanation": "Reversing the example, a below-equilibrium wage creates excess demand, so incentives move salary up; the downward options repeat the surplus case.",
+        "source_quote": "When the price of labor is not at the equilibrium, economic incentives tend to move salaries toward the equilibrium."
+      },
+      {
+        "stem": "In the Minneapolis-St. Paul-Bloomington example, how many more people want nursing jobs than employers want to fill at the $90,000 salary?",
+        "options": [
+          "45,000",
+          "40,000",
+          "85,000",
+          "5,000"
+        ],
+        "correct_index": 3,
+        "explanation": "45,000 seekers minus 40,000 positions gives a surplus of 5,000; 45,000 is just the number of seekers.",
+        "source_quote": "then 45,000 people want to work as nurses, but employers want to hire only 40,000 nurses."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "At a salary of $90,000, 45,000 people want to work as nurses but employers want to hire 40,000. What does this situation create in the labor market?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Fine; passage states surplus directly."
+    },
+    {
+      "stem": "Why do nurses' salaries tend to fall when they start above the equilibrium level?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Fine; matches passage incentive explanation."
+    },
+    {
+      "stem": "Suppose a city's nurse salary is set below equilibrium. Using the logic of the example of an above-equilibrium salary, what would you expect?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": false,
+      "distractor_plausibility": 3,
+      "note": "Requires extrapolation to below-equilibrium case, which the passage doesn't state; it's a logical inversion though."
+    },
+    {
+      "stem": "In the Minneapolis-St. Paul-Bloomington example, how many more people want nursing jobs than employers want to fill at the $90,000 salary?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 4,
+      "note": "Simple subtraction 45,000-40,000; distractors are numbers from passage."
+    }
+  ]
+}

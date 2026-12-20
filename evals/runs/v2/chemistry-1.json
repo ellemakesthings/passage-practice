@@ -1,0 +1,122 @@
+{
+  "id": "chemistry-1",
+  "subject": "Chemistry",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 6490,
+  "gen_cost_usd": 0.0112658,
+  "output": {
+    "questions": [
+      {
+        "stem": "Which development is identified as the starting point of humans practicing chemistry?",
+        "options": [
+          "Gaining mastery over fire and applying it to practical tasks",
+          "Isolating drugs such as opium from plants",
+          "Mixing copper and tin to produce bronze",
+          "Purifying alcohol through distillation"
+        ],
+        "correct_index": 0,
+        "explanation": "Chemistry began with controlling fire; the other options are later steps in separating and using components of matter.",
+        "source_quote": "Humans began to practice chemistry when they learned to control fire and use it to cook, make pottery, and smelt metals."
+      },
+      {
+        "stem": "A early craftsperson melts copper together with tin to get a harder material. Which term from the passage describes what was made?",
+        "options": [
+          "An alkali",
+          "An alloy",
+          "A dye",
+          "A distillate"
+        ],
+        "correct_index": 1,
+        "explanation": "Combining metals produces an alloy such as bronze; alkalis come from ashes, not metals.",
+        "source_quote": "Metals were combined to form alloys—for example, copper and tin were mixed together to make bronze—and more elaborate smelting techniques produced iron."
+      },
+      {
+        "stem": "What two ingredients were combined to prepare early soaps?",
+        "options": [
+          "Alcohol and plant dyes",
+          "Ashes and metal alloys",
+          "Fats and distilled alcohol",
+          "Alkalis from ashes and fats"
+        ],
+        "correct_index": 3,
+        "explanation": "Soaps came from alkalis (themselves extracted from ashes) combined with fats; ashes alone are not the second ingredient pairing with fats.",
+        "source_quote": "Alkalis were extracted from ashes, and soaps were prepared by combining these alkalis with fats."
+      },
+      {
+        "stem": "Which pairing correctly matches a substance with how it was obtained?",
+        "options": [
+          "Alcohol: extracted from ashes",
+          "Indigo: produced by fermentation",
+          "Tyrian purple: extracted from plant and animal matter",
+          "Bronze: purified by distillation"
+        ],
+        "correct_index": 2,
+        "explanation": "Dyes like Tyrian purple were extracted from living matter; alcohol was fermented then distilled, not made from ashes.",
+        "source_quote": "Dyes, such as indigo and Tyrian purple, were extracted from plant and animal matter."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "Which development is identified as the starting point of humans practicing chemistry?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Fine; distractors are later developments, mildly tempting."
+    },
+    {
+      "stem": "A early craftsperson melts copper together with tin to get a harder material. Which term from the passage describes what was made?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Grammar 'A early'; 'harder' is not in passage but alloy is clearly implied."
+    },
+    {
+      "stem": "What two ingredients were combined to prepare early soaps?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Clear; distractors reuse passage terms."
+    },
+    {
+      "stem": "Which pairing correctly matches a substance with how it was obtained?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 4,
+      "note": "Distractors swap real methods with substances; good."
+    }
+  ]
+}

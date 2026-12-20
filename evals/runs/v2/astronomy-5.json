@@ -1,0 +1,122 @@
+{
+  "id": "astronomy-5",
+  "subject": "Astronomy",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 7987,
+  "gen_cost_usd": 0.012873800000000001,
+  "output": {
+    "questions": [
+      {
+        "stem": "What did experiments with electric charges reveal about the origin of magnetism?",
+        "options": [
+          "Magnetism comes from charged particles that are in motion.",
+          "Magnetism comes from charges sitting still inside metals.",
+          "Magnetism is a separate force unrelated to electric charge.",
+          "Magnetism arises only when heavy wire is coiled."
+        ],
+        "correct_index": 0,
+        "explanation": "Experiments tied magnetism to moving charges; static charge is the tempting but wrong idea.",
+        "source_quote": "Experiments with electric charges demonstrated that magnetism was the result of moving charged particles."
+      },
+      {
+        "stem": "Why does a hardware-store magnet behave magnetically while an ordinary piece of similar material may not?",
+        "options": [
+          "Its atoms contain electrons, which other materials lack.",
+          "Its electrons are stationary, which produces a steady field.",
+          "Its electrons are moving in random directions that boost the field.",
+          "Many of its electrons spin in roughly the same direction, so their effects add up."
+        ],
+        "correct_index": 3,
+        "explanation": "Aligned electron motion creates magnetism; random motion would not, which is what the last option wrongly claims.",
+        "source_quote": "it is the alignment of their motion that causes the material to become magnetic."
+      },
+      {
+        "stem": "A student says magnetism was explained as soon as people first noticed it. Which statement best corrects this?",
+        "options": [
+          "It was understood in ancient times but its uses were discovered later.",
+          "Its effects were known for ages, but its cause was understood only in the nineteenth century.",
+          "Its cause was found in the nineteenth century, and its effects were noticed then too.",
+          "It remains unexplained even though electric charges have been studied."
+        ],
+        "correct_index": 1,
+        "explanation": "Magnetism was long known but its cause was not understood until the 1800s.",
+        "source_quote": "Magnetism was well known for much of recorded human history, but its cause was not understood until the nineteenth century."
+      },
+      {
+        "stem": "How does the cause of magnetism in an industrial electromagnet differ from that in a hardware-store magnet?",
+        "options": [
+          "The electromagnet relies on moving charge, while the store magnet relies on stationary charge.",
+          "The electromagnet depends on electron spin, while the store magnet depends on coils.",
+          "The electromagnet's motion is obvious in coils of wire, while the store magnet's is subtle electron spin.",
+          "The electromagnet is caused by moving charges, while the store magnet has no charge motion."
+        ],
+        "correct_index": 2,
+        "explanation": "Both involve moving charge; the electromagnet's motion is clear in coils, the store magnet's is subtle atomic spin. The last option wrongly says the store magnet has no motion.",
+        "source_quote": "Sometimes, the motion is clear, as in the coils of heavy wire that make an industrial electromagnet."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "What did experiments with electric charges reveal about the origin of magnetism?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Clear and direct; distractors are weak."
+    },
+    {
+      "stem": "Why does a hardware-store magnet behave magnetically while an ordinary piece of similar material may not?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "The passage doesn't discuss ordinary similar material, but alignment is clearly the cause."
+    },
+    {
+      "stem": "A student says magnetism was explained as soon as people first noticed it. Which statement best corrects this?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Fine; option C is somewhat plausible but wrong."
+    },
+    {
+      "stem": "How does the cause of magnetism in an industrial electromagnet differ from that in a hardware-store magnet?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 4,
+      "note": "D is wrong since electron spin is also motion; C is correct."
+    }
+  ]
+}

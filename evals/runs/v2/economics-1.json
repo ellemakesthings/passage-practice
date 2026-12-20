@@ -1,0 +1,122 @@
+{
+  "id": "economics-1",
+  "subject": "Economics",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 7738,
+  "gen_cost_usd": 0.012239800000000002,
+  "output": {
+    "questions": [
+      {
+        "stem": "What does scarcity mean in economics?",
+        "options": [
+          "Human desires for goods, services and resources are greater than the supply available",
+          "Goods and services are only available to people with high incomes",
+          "Resources have run out and can no longer be used to produce anything",
+          "Businesses produce fewer goods than they did in the past"
+        ],
+        "correct_index": 0,
+        "source_quote": "Scarcity means that human wants for goods, services and resources exceed what is available.",
+        "explanation": "Scarcity is wants exceeding availability; the income-based option confuses scarcity with poverty."
+      },
+      {
+        "stem": "A billionaire claims that scarcity does not affect them because they can buy anything. Which idea best challenges this claim?",
+        "options": [
+          "Wealthy people must pay higher prices for raw materials than others do",
+          "Wealthy people still have only 24 usable hours a day, so time remains limited for them",
+          "Wealthy people make only societal decisions, not individual ones",
+          "Wealthy people have more wants than poor people do"
+        ],
+        "correct_index": 1,
+        "source_quote": "Of course, the ultimate scarce resource is time- everyone, rich or poor, has just 24 expendable hours in the day to earn income to acquire goods and services, for leisure time, or for sleep.",
+        "explanation": "Time is limited for everyone regardless of wealth; the 'more wants' option is not stated in the text."
+      },
+      {
+        "stem": "Why can a factory not produce unlimited goods, even if people want them?",
+        "options": [
+          "Consumers have a limited desire for the goods",
+          "Economics rules forbid producing more than society needs",
+          "Inputs such as labor, land and raw materials exist only in limited amounts",
+          "Time is the only resource that is limited"
+        ],
+        "correct_index": 2,
+        "source_quote": "Resources, such as labor, tools, land, and raw materials are necessary to produce the goods and services we want but they exist in limited supply.",
+        "explanation": "Production inputs are limited; the time-only option wrongly says no other resources are limited, and the first option reverses the scarcity idea."
+      },
+      {
+        "stem": "Which situation is an example of the kind of decision economics studies?",
+        "options": [
+          "A scientist measuring the mass of a mineral sample",
+          "A judge interpreting a law in a court case",
+          "A student memorizing a list of vocabulary words",
+          "A family choosing how to spend a limited monthly budget"
+        ],
+        "correct_index": 3,
+        "source_quote": "Economics is the study of how humans make decisions in the face of scarcity.",
+        "explanation": "Economics concerns choices under scarcity, such as a family allocating limited money; the others involve no such tradeoff decision."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "What does scarcity mean in economics?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Straightforward restatement of the passage definition; distractors are weak."
+    },
+    {
+      "stem": "A billionaire claims that scarcity does not affect them because they can buy anything. Which idea best challenges this claim?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Passage says everyone, rich or poor, has just 24 hours; the other options are unsupported."
+    },
+    {
+      "stem": "Why can a factory not produce unlimited goods, even if people want them?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Passage says resources like labor, land and raw materials are limited; D is contradicted by the passage's resource list."
+    },
+    {
+      "stem": "Which situation is an example of the kind of decision economics studies?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Family decisions under scarcity are named in the passage; the other options are clearly non-economic."
+    }
+  ]
+}

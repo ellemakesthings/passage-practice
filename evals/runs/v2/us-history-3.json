@@ -1,0 +1,122 @@
+{
+  "id": "us-history-3",
+  "subject": "U.S. History",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 8426,
+  "gen_cost_usd": 0.013773800000000003,
+  "output": {
+    "questions": [
+      {
+        "stem": "Why did Andros's decision to question existing land titles upset many New England Puritans?",
+        "options": [
+          "Many of their titles made no mention of the king, so they now faced fees to have them reconfirmed.",
+          "Their titles had been granted by James II, who now wished to revoke them.",
+          "The titles were being transferred to colonial governors in New York and New Jersey.",
+          "Andros required the titles to be registered in England, which was costly and slow."
+        ],
+        "correct_index": 0,
+        "explanation": "Titles not acknowledging the king were challenged and charged reconfirmation fees; the other options invent details not in the passage.",
+        "source_quote": "His regime caused great uneasiness among New England Puritans when it called into question the many land titles that did not acknowledge the king and imposed fees for their reconfirmation."
+      },
+      {
+        "stem": "Why was Andros's commitment to enforcing the Navigation Acts a threat to New England?",
+        "options": [
+          "It would have forced the colonies to give up their separate charters.",
+          "It endangered a commercial system that depended heavily on illegal trade.",
+          "It would have banned New England merchants from trading with New York.",
+          "It imposed fees on land that merchants had used for shipping."
+        ],
+        "correct_index": 1,
+        "explanation": "The region's trade was largely smuggling, so enforcement would disrupt it; the fee option confuses this with the land title issue.",
+        "source_quote": "Andros also committed himself to enforcing the Navigation Acts, a move that threatened to disrupt the region’s trade, which was based largely on smuggling."
+      },
+      {
+        "stem": "Which statement best describes how the Dominion of New England changed between 1686 and 1688?",
+        "options": [
+          "It lost Rhode Island and Connecticut after they objected to Andros.",
+          "It was split into a northern and a southern colony.",
+          "It grew by taking in New York and New Jersey.",
+          "It was handed over to a governor from New York."
+        ],
+        "correct_index": 2,
+        "explanation": "In 1688 New York and New Jersey were added; Andros was a former New York governor, not a replacement from there.",
+        "source_quote": "The Dominion included all the New England colonies (Massachusetts, New Hampshire, Plymouth, Connecticut, New Haven, and Rhode Island) and in 1688 was enlarged by the addition of New York and New Jersey."
+      },
+      {
+        "stem": "What does James II's creation of the Dominion of New England show about his approach to the colonies?",
+        "options": [
+          "He wanted to give colonists more local self-rule under a single charter.",
+          "He intended to end colonial trade with England.",
+          "He hoped to favor Puritans by uniting their colonies.",
+          "He aimed to bring the colonies under a more centralized state."
+        ],
+        "correct_index": 3,
+        "explanation": "James applied his concept of a centralized state; the self-rule option reverses this, and Puritans were actually unsettled by the regime.",
+        "source_quote": "In 1686, James II applied his concept of a centralized state to the colonies by creating an enormous colony called the Dominion of New England."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "Why did Andros's decision to question existing land titles upset many New England Puritans?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Passage says titles not acknowledging the king were questioned and fees imposed; fits A."
+    },
+    {
+      "stem": "Why was Andros's commitment to enforcing the Navigation Acts a threat to New England?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Trade based largely on smuggling; B matches."
+    },
+    {
+      "stem": "Which statement best describes how the Dominion of New England changed between 1686 and 1688?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Stem is clear; C is stated directly. Andros was a former NY governor, so D is wrong."
+    },
+    {
+      "stem": "What does James II's creation of the Dominion of New England show about his approach to the colonies?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Passage says James applied his concept of a centralized state."
+    }
+  ]
+}

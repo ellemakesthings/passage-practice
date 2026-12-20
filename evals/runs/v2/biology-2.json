@@ -1,0 +1,122 @@
+{
+  "id": "biology-2",
+  "subject": "Biology",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 12281,
+  "gen_cost_usd": 0.0280264,
+  "output": {
+    "questions": [
+      {
+        "stem": "Why might an athlete eat a large amount of carbohydrates before an important competition?",
+        "options": [
+          "To make sure the body has plenty of energy available for high-level performance",
+          "To lose weight before the event begins",
+          "To replace the proteins that muscles use during exercise",
+          "To store extra vitamins for use during competition"
+        ],
+        "correct_index": 0,
+        "explanation": "Carb-loading is described as ensuring enough energy; weight loss is the goal of low-carb dieting, not carb-loading.",
+        "source_quote": "Athletes, in contrast, often “carb-load” before important competitions to ensure that they have enough energy to compete at a high level."
+      },
+      {
+        "stem": "How do the goals of people on \"low-carb\" diets and athletes who \"carb-load\" differ?",
+        "options": [
+          "Both groups want to lose weight, but they use different foods",
+          "Dieters aim to lose weight, while athletes aim to have plenty of energy",
+          "Dieters aim to build muscle, while athletes aim to lose weight",
+          "Athletes aim to avoid starch, while dieters aim to increase it"
+        ],
+        "correct_index": 1,
+        "explanation": "Low-carb is for weight loss; carb-loading is for energy. The first option wrongly says both want weight loss.",
+        "source_quote": "To lose weight, some individuals adhere to “low-carb” diets."
+      },
+      {
+        "stem": "Which description of glucose best fits the passage?",
+        "options": [
+          "A complex macromolecule that is separate from starch",
+          "A natural food source such as grains, fruits, or vegetables",
+          "A simple sugar that is a component of starch and supplies energy",
+          "A type of diet that athletes follow before competitions"
+        ],
+        "correct_index": 2,
+        "explanation": "Glucose is a simple sugar in starch that provides energy; grains and vegetables are sources of it, not glucose itself.",
+        "source_quote": "glucose, a simple sugar that is a component of starch and an ingredient in many staple foods."
+      },
+      {
+        "stem": "A student claims that carbohydrates matter only as an energy source for humans. What does the passage suggest about this claim?",
+        "options": [
+          "It is correct, since glucose is the sole role of carbohydrates",
+          "It is correct for animals but not for plants",
+          "It is incorrect, since carbohydrates do not provide energy at all",
+          "It is incomplete, since carbohydrates also have other important functions in humans, animals, and plants"
+        ],
+        "correct_index": 3,
+        "explanation": "The passage says carbohydrates have other important functions in humans, animals, and plants; energy is still one function, so the last option is wrong.",
+        "source_quote": "Carbohydrates also have other important functions in humans, animals, and plants."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "Why might an athlete eat a large amount of carbohydrates before an important competition?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Straightforward; distractors are clearly off-topic."
+    },
+    {
+      "stem": "How do the goals of people on \"low-carb\" diets and athletes who \"carb-load\" differ?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Passage implies dieters lose weight; distractors are weak."
+    },
+    {
+      "stem": "Which description of glucose best fits the passage?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Directly stated in the passage."
+    },
+    {
+      "stem": "A student claims that carbohydrates matter only as an energy source for humans. What does the passage suggest about this claim?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Correct answer is clearly the longest and most hedged; other options are easy to dismiss."
+    }
+  ]
+}

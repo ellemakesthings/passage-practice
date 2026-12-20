@@ -1,0 +1,16 @@
+{
+  "name": "passage-practice",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Highlight a textbook passage, get practice questions you can check. Chrome extension + eval harness.",
+  "scripts": {
+    "eval": "node evals/run.mjs",
+    "report": "node evals/report.mjs",
+    "test": "node --test evals/tools/core.test.mjs"
+  },
+  "optionalDependencies": {
+    "@anthropic-ai/sdk": "^1.23.0"
+  },
+  "engines": { "node": ">=22" }
+}

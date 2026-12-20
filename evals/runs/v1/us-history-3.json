@@ -1,0 +1,122 @@
+{
+  "id": "us-history-3",
+  "subject": "U.S. History",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 5999,
+  "gen_cost_usd": 0.012006800000000001,
+  "output": {
+    "questions": [
+      {
+        "stem": "Who did James II place in charge of the Dominion of New England?",
+        "options": [
+          "Sir Edmund Andros",
+          "William Penn",
+          "John Winthrop",
+          "Sir William Berkeley"
+        ],
+        "correct_index": 0,
+        "source_quote": "James placed in charge Sir Edmund Andros, a former colonial governor of New York.",
+        "explanation": "The passage states James placed Sir Edmund Andros in charge."
+      },
+      {
+        "stem": "Which colonies were added to the Dominion of New England in 1688?",
+        "options": [
+          "Pennsylvania and Delaware",
+          "New York and New Jersey",
+          "Maryland and Virginia",
+          "Connecticut and Rhode Island"
+        ],
+        "correct_index": 1,
+        "source_quote": "The Dominion included all the New England colonies (Massachusetts, New Hampshire, Plymouth, Connecticut, New Haven, and Rhode Island) and in 1688 was enlarged by the addition of New York and New Jersey.",
+        "explanation": "The Dominion was enlarged in 1688 by adding New York and New Jersey."
+      },
+      {
+        "stem": "Why did Andros's regime cause uneasiness among New England Puritans regarding land?",
+        "options": [
+          "It confiscated all farmland for the Crown without compensation.",
+          "It banned Puritans from owning land.",
+          "It questioned land titles that did not acknowledge the king and charged fees to reconfirm them.",
+          "It gave Puritans' land to Native American tribes."
+        ],
+        "correct_index": 2,
+        "source_quote": "His regime caused great uneasiness among New England Puritans when it called into question the many land titles that did not acknowledge the king and imposed fees for their reconfirmation.",
+        "explanation": "Andros challenged titles not acknowledging the king and charged reconfirmation fees."
+      },
+      {
+        "stem": "Why was Andros's commitment to enforcing the Navigation Acts threatening to New England?",
+        "options": [
+          "The Acts prohibited the colonists from farming.",
+          "The Acts required colonists to join the Church of England.",
+          "The Acts abolished colonial assemblies.",
+          "The region's trade was based largely on smuggling, which enforcement could disrupt."
+        ],
+        "correct_index": 3,
+        "source_quote": "Andros also committed himself to enforcing the Navigation Acts, a move that threatened to disrupt the region’s trade, which was based largely on smuggling.",
+        "explanation": "Because New England trade depended heavily on smuggling, enforcement threatened it."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "Who did James II place in charge of the Dominion of New England?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Distractors are real colonial figures but not mentioned in the passage."
+    },
+    {
+      "stem": "Which colonies were added to the Dominion of New England in 1688?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Connecticut and Rhode Island are in the passage as original members, which makes D a tempting but wrong option."
+    },
+    {
+      "stem": "Why did Andros's regime cause uneasiness among New England Puritans regarding land?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "The correct option is more detailed than the others, and the distractors are extreme."
+    },
+    {
+      "stem": "Why was Andros's commitment to enforcing the Navigation Acts threatening to New England?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "The correct option is the longest and mirrors the passage wording. The distractors are unrelated to the passage."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Passage → Practice · Settings</title>
+  <link rel="stylesheet" href="panel.css">
+  <link rel="stylesheet" href="options.css">
+</head>
+<body class="options">
+  <header class="top">
+    <div class="brand"><span class="mark">P</span><span>Passage <span class="arrow">→</span> Practice</span></div>
+    <span class="settings">Settings</span>
+  </header>
+  <main>
+    <form id="form">
+      <label>Claude API key
+        <input type="password" name="apiKey" autocomplete="off" spellcheck="false" placeholder="sk-ant-…">
+        <span class="hint">Stored only in this browser (chrome.storage.local). Requests go straight from here to api.anthropic.com. Get a key at platform.claude.com.</span>
+      </label>
+      <label>Model
+        <select name="model">
+          <option value="claude-sonnet-5-5">Claude Sonnet 5.5 (default)</option>
+          <option value="claude-opus-5-5">Claude Opus 5.5</option>
+          <option value="claude-haiku-5-5">Claude Haiku 5.5</option>
+        </select>
+      </label>
+      <label>Questions per passage
+        <select name="count"><option>3</option><option selected>4</option><option>5</option></select>
+      </label>
+      <label>Prompt version
+        <select name="version">
+          <option value="v2">v2 · after eval (recommended)</option>
+          <option value="v1">v1 · first draft</option>
+        </select>
+        <span class="hint">Both are in the repo with an eval report that compares them.</span>
+      </label>
+      <div class="row">
+        <button type="submit" class="primary">Save</button>
+        <button type="button" id="test">Test key</button>
+        <span id="msg" class="hint"></span>
+      </div>
+    </form>
+  </main>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+{
+  "id": "chemistry-3",
+  "subject": "Chemistry",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 8663,
+  "gen_cost_usd": 0.0142358,
+  "output": {
+    "questions": [
+      {
+        "stem": "Why is Cr(VI) contamination of water a greater concern than Cr(III) contamination?",
+        "options": [
+          "Cr(VI) is far more harmful to living things and its compounds dissolve fairly readily in water.",
+          "Cr(VI) is found in vitamin supplements, so people are exposed to it more often.",
+          "Cr(III) dissolves readily in water, but Cr(VI) is much less toxic than Cr(III).",
+          "Cr(VI) is used in industry, whereas Cr(III) has no industrial uses."
+        ],
+        "correct_index": 0,
+        "explanation": "Cr(VI) is both more toxic and reasonably water soluble; the supplement ingredient is Cr(III), and the solubility claim in option 3 is reversed.",
+        "source_quote": "But Cr(VI) is much more toxic and forms compounds that are reasonably soluble in water."
+      },
+      {
+        "stem": "A nutrition student claims that because chromium can harm the body, any chromium in a vitamin supplement must be dangerous. Which response best matches the information given?",
+        "options": [
+          "Supplements contain Cr(VI), but only in amounts too small to cause harm.",
+          "The form matters: supplements contain Cr(III), which has low toxicity.",
+          "Chromium is harmful in every form, but the body clears it from supplements quickly.",
+          "Supplements contain chromium that is highly soluble, so it is quickly removed from the body."
+        ],
+        "correct_index": 1,
+        "explanation": "Cr(III) is the supplement ingredient and has low toxicity; the tempting option 1 wrongly places Cr(VI) in supplements.",
+        "source_quote": "Cr(III), an ingredient of many vitamin and nutritional supplements, forms compounds that are not very soluble in water, and it has low toxicity."
+      },
+      {
+        "stem": "Which of the following is a use of chromium compounds that is described as having occurred near Hinckley?",
+        "options": [
+          "Chrome plating of metal parts",
+          "Making dyes",
+          "Preventing corrosion in cooling tower water",
+          "Preserving wood and other materials"
+        ],
+        "correct_index": 2,
+        "explanation": "The passage ties Hinckley specifically to corrosion prevention in cooling tower water; the other uses are listed as general industrial uses.",
+        "source_quote": "and to prevent corrosion in cooling tower water, as occurred near Hinckley."
+      },
+      {
+        "stem": "Which statement about the health effects of Cr(VI) is supported?",
+        "options": [
+          "Harm is limited to the lungs and digestive tract, where exposure first occurs.",
+          "Harm occurs only after large, long-term exposures.",
+          "Cr(VI) mainly affects the blood, while the immune system is unaffected.",
+          "Even small exposures can injure many organs and body systems, including the kidneys and skin."
+        ],
+        "correct_index": 3,
+        "explanation": "Small amounts of Cr(VI) can damage many systems; the other options narrow the effects or require large doses, contradicting this.",
+        "source_quote": "Exposure to small amounts of Cr(VI) can lead to damage of the respiratory, gastrointestinal, and immune systems, as well as the kidneys, liver, blood, and skin."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "Why is Cr(VI) contamination of water a greater concern than Cr(III) contamination?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Clear; distractors are fairly obviously contradicted by the passage."
+    },
+    {
+      "stem": "A nutrition student claims that because chromium can harm the body, any chromium in a vitamin supplement must be dangerous. Which response best matches the information given?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Passage says Cr(III) is in supplements and has low toxicity; the other options are unsupported."
+    },
+    {
+      "stem": "Which of the following is a use of chromium compounds that is described as having occurred near Hinckley?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 4,
+      "note": "Only the cooling tower use is tied to Hinckley; the other uses are general industrial uses."
+    },
+    {
+      "stem": "Which statement about the health effects of Cr(VI) is supported?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Passage lists many affected systems from small amounts of Cr(VI)."
+    }
+  ]
+}

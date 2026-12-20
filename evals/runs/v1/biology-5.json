@@ -1,0 +1,122 @@
+{
+  "id": "biology-5",
+  "subject": "Biology",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 6505,
+  "gen_cost_usd": 0.012636800000000002,
+  "output": {
+    "questions": [
+      {
+        "stem": "What happens to the potential energy of a compound when it is oxidized by losing an electron?",
+        "options": [
+          "Its potential energy decreases",
+          "Its potential energy increases",
+          "Its potential energy stays the same",
+          "Its potential energy is released as a single destructive burst"
+        ],
+        "correct_index": 0,
+        "explanation": "The passage states that removing an electron (oxidation) decreases the potential energy of the oxidized compound.",
+        "source_quote": "The removal of an electron from a molecule (oxidizing it), results in a decrease in potential energy in the oxidized compound."
+      },
+      {
+        "stem": "According to the passage, what happens to an electron removed from a molecule in a cell?",
+        "options": [
+          "It remains free in the cytoplasm",
+          "It is shifted to a second compound, reducing that compound",
+          "It is destroyed and its energy is lost",
+          "It is immediately converted into a hydrogen atom and exported from the cell"
+        ],
+        "correct_index": 1,
+        "explanation": "The electron does not stay unbonded; it is transferred to a second compound, which becomes reduced.",
+        "source_quote": "Rather, the electron is shifted to a second compound, reducing the second compound."
+      },
+      {
+        "stem": "Why is the transfer of electrons between molecules important to cells?",
+        "options": [
+          "Most of the energy stored in atoms and used to fuel cell functions is in the form of high-energy electrons",
+          "Electron transfer prevents any change in the potential energy of molecules",
+          "Electrons are the main structural components of the cytoplasm",
+          "Electron transfer converts all food energy into heat"
+        ],
+        "correct_index": 0,
+        "explanation": "The passage says electron transfer matters because most usable energy is carried in high-energy electrons.",
+        "source_quote": "The transfer of electrons between molecules is important because most of the energy stored in atoms and used to fuel cell functions is in the form of high-energy electrons."
+      },
+      {
+        "stem": "What advantage does transferring energy as high-energy electrons give the cell?",
+        "options": [
+          "It lets the cell store energy permanently without using it",
+          "It lets the cell transfer and use energy incrementally in small packages rather than in a single, destructive burst",
+          "It lets the cell avoid oxidation and reduction reactions",
+          "It ensures that energy is released all at once for maximum efficiency"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage says electron transfer allows incremental energy use in small packages instead of a destructive burst.",
+        "source_quote": "The transfer of energy in the form of high-energy electrons allows the cell to transfer and use energy in an incremental fashion—in small packages rather than in a single, destructive burst."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "What happens to the potential energy of a compound when it is oxidized by losing an electron?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Straightforward recall; distractors weak."
+    },
+    {
+      "stem": "According to the passage, what happens to an electron removed from a molecule in a cell?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Direct recall; wrong options are clearly contradicted."
+    },
+    {
+      "stem": "Why is the transfer of electrons between molecules important to cells?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Correct option nearly copies the passage; distractors are silly."
+    },
+    {
+      "stem": "What advantage does transferring energy as high-energy electrons give the cell?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Correct answer copied from the passage; distractors obviously wrong."
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "biology-3",
+  "subject": "Biology",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 8175,
+  "gen_cost_usd": 0.015338400000000002,
+  "output": {
+    "questions": [
+      {
+        "stem": "Why do scientists describe mitochondria as the cell's \"powerhouses\"?",
+        "options": [
+          "They produce the molecule that carries usable energy for the cell",
+          "They store the cell's long-term supply of fat and glucose",
+          "They take in oxygen so the rest of the cell does not need it",
+          "They break down carbon dioxide into usable fuel"
+        ],
+        "correct_index": 0,
+        "explanation": "Mitochondria make ATP, the main energy-carrying molecule; the tempting option about long-term storage confuses ATP's short-term role with fat or glucose storage.",
+        "source_quote": "they are responsible for making adenosine triphosphate (ATP), the cell’s main energy-carrying molecule."
+      },
+      {
+        "stem": "Which statement correctly describes ATP's role in the cell?",
+        "options": [
+          "It is the cell's long-term energy reserve",
+          "It is the nutrient that cells take in as food",
+          "It is the cell's short-term stored energy",
+          "It is the waste product of cellular respiration"
+        ],
+        "correct_index": 2,
+        "explanation": "ATP is short-term stored energy; glucose is the nutrient and carbon dioxide is the waste.",
+        "source_quote": "ATP represents the cell's short-term stored energy."
+      },
+      {
+        "stem": "A student claims that the carbon dioxide in exhaled breath is simply the oxygen inhaled earlier, unchanged. Based on the passage, what is the best correction?",
+        "options": [
+          "Exhaled carbon dioxide is made by the lungs from the air they take in",
+          "Exhaled carbon dioxide is released when ATP is used up by muscles",
+          "Exhaled carbon dioxide is stored in mitochondria until it is needed",
+          "Exhaled carbon dioxide is produced in cells as a byproduct of making ATP"
+        ],
+        "correct_index": 3,
+        "explanation": "CO2 is a byproduct of cellular respiration; the ATP-use option reverses where the CO2 comes from (making ATP, not using it).",
+        "source_quote": "In fact, the carbon dioxide that you exhale with every breath comes from the cellular reactions that produce carbon dioxide as a byproduct."
+      },
+      {
+        "stem": "Which pair correctly lists what cellular respiration in mitochondria uses and what it yields?",
+        "options": [
+          "Uses carbon dioxide and glucose; yields oxygen and ATP",
+          "Uses oxygen and glucose; yields ATP and carbon dioxide",
+          "Uses ATP and oxygen; yields glucose and carbon dioxide",
+          "Uses glucose only; yields ATP and oxygen"
+        ],
+        "correct_index": 1,
+        "explanation": "Respiration uses nutrients like glucose plus oxygen to make ATP, with carbon dioxide as waste; the other options swap inputs and outputs.",
+        "source_quote": "In mitochondria, this process uses oxygen and produces carbon dioxide as a waste product."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "Why do scientists describe mitochondria as the cell's \"powerhouses\"?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Fine; distractors somewhat weak."
+    },
+    {
+      "stem": "Which statement correctly describes ATP's role in the cell?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 4,
+      "note": "Passage says short-term stored energy; A is a good contrast distractor."
+    },
+    {
+      "stem": "A student claims that the carbon dioxide in exhaled breath is simply the oxygen inhaled earlier, unchanged. Based on the passage, what is the best correction?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Correct answer is clearly longer and more specific; others are obviously off."
+    },
+    {
+      "stem": "Which pair correctly lists what cellular respiration in mitochondria uses and what it yields?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Passage doesn't explicitly say glucose is used alongside oxygen in the same sentence, but it's clearly stated."
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "psychology-3",
+  "subject": "Psychology",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 7708,
+  "gen_cost_usd": 0.015380399999999999,
+  "output": {
+    "questions": [
+      {
+        "stem": "A patient reports constant fatigue and often feels cold even in warm rooms. Which thyroid condition fits these symptoms?",
+        "options": [
+          "Hypothyroidism, in which hormone levels are reduced",
+          "Hyperthyroidism, in which too much thyroxine is secreted",
+          "Graves' disease, in which excess hormone causes agitation",
+          "Hyperthyroidism, in which metabolism speeds up and causes weight loss"
+        ],
+        "correct_index": 0,
+        "explanation": "Tiredness and feeling cold are tied to low hormone levels (hypothyroidism); the other options describe excess hormone, which causes agitation and weight loss.",
+        "source_quote": "In hypothyroidism, reduced hormone levels cause sufferers to experience tiredness, and they often complain of feeling cold."
+      },
+      {
+        "stem": "Why is Graves' disease classified as an autoimmune disease?",
+        "options": [
+          "The thyroid stops producing enough thyroxine on its own",
+          "The body's own defenses attack the body itself",
+          "Excess thyroxine damages the immune system",
+          "Medication disrupts the balance of hormones in the neck"
+        ],
+        "correct_index": 1,
+        "explanation": "Autoimmune means the body attacks itself; option 3 reverses cause and effect, since Graves' causes the hormone excess.",
+        "source_quote": "One cause of hyperthyroidism is Graves' disease, an autoimmune disease in which one’s own body attacks itself."
+      },
+      {
+        "stem": "Which set of symptoms would suggest an overactive thyroid rather than an underactive one?",
+        "options": [
+          "Tiredness, weight gain, and feeling cold",
+          "Tiredness, bulging eyes, and feeling cold",
+          "Agitation, bulging eyes, and weight loss",
+          "Agitation, weight gain, and low appetite"
+        ],
+        "correct_index": 2,
+        "explanation": "Agitation, bulging eyes, and weight loss are listed for hyperthyroidism; the others mix in hypothyroid symptoms or unlisted ones.",
+        "source_quote": "In hyperthyroidism, the thyroid secretes too much of the hormone thyroxine, causing agitation, bulging eyes, and weight loss."
+      },
+      {
+        "stem": "What is the general goal of medications used for thyroid disorders?",
+        "options": [
+          "Removing the thyroid gland from the neck",
+          "Suppressing appetite and growth to reduce symptoms",
+          "Raising thyroxine production in every patient",
+          "Restoring a healthy balance in thyroid hormone levels"
+        ],
+        "correct_index": 3,
+        "explanation": "Treatment aims to reestablish hormone balance, so it may raise or lower hormones depending on the disorder; raising in everyone would worsen hyperthyroidism.",
+        "source_quote": "Fortunately, thyroid disorders are often treatable with medications that help reestablish a balance in the hormones secreted by the thyroid."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "A patient reports constant fatigue and often feels cold even in warm rooms. Which thyroid condition fits these symptoms?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Clear; distractors partly mismatch symptoms but are reasonable."
+    },
+    {
+      "stem": "Why is Graves' disease classified as an autoimmune disease?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Correct option echoes passage wording; distractors are fairly weak."
+    },
+    {
+      "stem": "Which set of symptoms would suggest an overactive thyroid rather than an underactive one?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Passage lists these hyperthyroid symptoms directly; others mix in hypothyroid ones."
+    },
+    {
+      "stem": "What is the general goal of medications used for thyroid disorders?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Wrong options are clearly unsupported (gland removal, suppressing appetite)."
+    }
+  ]
+}

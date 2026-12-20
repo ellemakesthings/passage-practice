@@ -1,0 +1,122 @@
+{
+  "id": "psychology-3",
+  "subject": "Psychology",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 5718,
+  "gen_cost_usd": 0.0111208,
+  "output": {
+    "questions": [
+      {
+        "stem": "According to the passage, which of the following is a symptom of hyperthyroidism?",
+        "options": [
+          "Feeling cold",
+          "Tiredness",
+          "Weight loss",
+          "Reduced hormone levels"
+        ],
+        "correct_index": 2,
+        "explanation": "The passage lists agitation, bulging eyes, and weight loss as symptoms of hyperthyroidism; feeling cold and tiredness are linked to hypothyroidism.",
+        "source_quote": "In hyperthyroidism, the thyroid secretes too much of the hormone thyroxine, causing agitation, bulging eyes, and weight loss."
+      },
+      {
+        "stem": "Which condition is described as an autoimmune disease that can cause hyperthyroidism?",
+        "options": [
+          "Hypothyroidism",
+          "Graves' disease",
+          "Thyroxine deficiency",
+          "Metabolic syndrome"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage identifies Graves' disease as an autoimmune cause of hyperthyroidism.",
+        "source_quote": "One cause of hyperthyroidism is Graves' disease, an autoimmune disease in which one’s own body attacks itself."
+      },
+      {
+        "stem": "A patient complains of constant tiredness and often feels cold. Based on the passage, which condition is most likely?",
+        "options": [
+          "Hypothyroidism",
+          "Hyperthyroidism",
+          "Graves' disease",
+          "Excess thyroxine secretion"
+        ],
+        "correct_index": 0,
+        "explanation": "The passage links reduced hormone levels (hypothyroidism) with tiredness and feeling cold.",
+        "source_quote": "In hypothyroidism, reduced hormone levels cause sufferers to experience tiredness, and they often complain of feeling cold."
+      },
+      {
+        "stem": "According to the passage, how are thyroid disorders often treated?",
+        "options": [
+          "With medications that restore hormone balance",
+          "By removing the thyroid gland",
+          "With changes in diet only",
+          "They are generally untreatable"
+        ],
+        "correct_index": 0,
+        "explanation": "The passage says thyroid disorders are often treatable with medications that help reestablish hormone balance.",
+        "source_quote": "Fortunately, thyroid disorders are often treatable with medications that help reestablish a balance in the hormones secreted by the thyroid."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "According to the passage, which of the following is a symptom of hyperthyroidism?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Distractors are hypothyroidism symptoms; fine but fairly easy."
+    },
+    {
+      "stem": "Which condition is described as an autoimmune disease that can cause hyperthyroidism?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Thyroxine deficiency and metabolic syndrome are not in the passage; weak distractors."
+    },
+    {
+      "stem": "A patient complains of constant tiredness and often feels cold. Based on the passage, which condition is most likely?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Straightforward application; Graves' and excess thyroxine are hyperthyroid-linked."
+    },
+    {
+      "stem": "According to the passage, how are thyroid disorders often treated?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Distractors are obviously unsupported."
+    }
+  ]
+}

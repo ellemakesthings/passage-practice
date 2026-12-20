@@ -1,0 +1,122 @@
+{
+  "id": "economics-1",
+  "subject": "Economics",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 6013,
+  "gen_cost_usd": 0.010692799999999999,
+  "output": {
+    "questions": [
+      {
+        "stem": "According to the passage, how is economics defined?",
+        "options": [
+          "The study of how money moves through businesses and governments",
+          "The study of how humans make decisions in the face of scarcity",
+          "The study of how to eliminate scarcity in society",
+          "The study of how families earn income and save"
+        ],
+        "correct_index": 1,
+        "source_quote": "Economics is the study of how humans make decisions in the face of scarcity.",
+        "explanation": "The passage's opening sentence gives this exact definition."
+      },
+      {
+        "stem": "What does scarcity mean, according to the passage?",
+        "options": [
+          "Resources are completely absent from an economy",
+          "Only poor people lack goods and services",
+          "Human wants for goods, services and resources exceed what is available",
+          "Goods and services are too expensive for businesses to produce"
+        ],
+        "correct_index": 2,
+        "source_quote": "Scarcity means that human wants for goods, services and resources exceed what is available.",
+        "explanation": "This sentence directly defines scarcity as wants exceeding availability."
+      },
+      {
+        "stem": "Which of the following is NOT listed in the passage as a resource needed to produce goods and services?",
+        "options": [
+          "Labor",
+          "Land",
+          "Raw materials",
+          "Advertising"
+        ],
+        "correct_index": 3,
+        "source_quote": "Resources, such as labor, tools, land, and raw materials are necessary to produce the goods and services we want but they exist in limited supply.",
+        "explanation": "Labor, tools, land and raw materials are listed; advertising is not."
+      },
+      {
+        "stem": "Why does the passage call time the \"ultimate scarce resource\"?",
+        "options": [
+          "Rich people have more hours in the day than poor people",
+          "Time can be saved and used later for leisure",
+          "Everyone has only 24 expendable hours a day, regardless of wealth",
+          "Time is needed only to produce goods, not for leisure"
+        ],
+        "correct_index": 2,
+        "source_quote": "Of course, the ultimate scarce resource is time- everyone, rich or poor, has just 24 expendable hours in the day to earn income to acquire goods and services, for leisure time, or for sleep.",
+        "explanation": "The passage says everyone, rich or poor, has just 24 hours a day."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "According to the passage, how is economics defined?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Direct recall; distractors are clearly off-topic."
+    },
+    {
+      "stem": "What does scarcity mean, according to the passage?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Direct recall; distractors are weak."
+    },
+    {
+      "stem": "Which of the following is NOT listed in the passage as a resource needed to produce goods and services?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Passage lists labor, tools, land, raw materials; advertising is absent. Fine."
+    },
+    {
+      "stem": "Why does the passage call time the \"ultimate scarce resource\"?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Passage says everyone, rich or poor, has 24 hours. Distractors contradict the passage."
+    }
+  ]
+}

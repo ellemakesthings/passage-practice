@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Passage → Practice",
+  "short_name": "Practice",
+  "version": "0.1.0",
+  "description": "Highlight a passage, get practice questions with an answer key and the exact line each one tests.",
+  "minimum_chrome_version": "116",
+  "permissions": ["contextMenus", "sidePanel", "storage"],
+  "host_permissions": ["https://api.anthropic.com/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "side_panel": { "default_path": "panel.html" },
+  "options_page": "options.html",
+  "action": { "default_title": "Passage → Practice" },
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" }
+}

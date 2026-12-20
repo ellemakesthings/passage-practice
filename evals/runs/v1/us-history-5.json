@@ -1,0 +1,122 @@
+{
+  "id": "us-history-5",
+  "subject": "U.S. History",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 6192,
+  "gen_cost_usd": 0.0117488,
+  "output": {
+    "questions": [
+      {
+        "stem": "According to the passage, how did revolutionary leaders differ from the British regarding enslaved allies?",
+        "options": [
+          "They freed enslaved allies automatically, as the British did",
+          "They did not grant enslaved allies freedom as a matter of course",
+          "They refused to accept any Black people as allies",
+          "They freed all enslaved people at the war's start"
+        ],
+        "correct_index": 1,
+        "source_quote": "revolutionary leaders—unlike the British—did not grant these allies their freedom as a matter of course.",
+        "explanation": "The passage says that, unlike the British, revolutionary leaders did not automatically free enslaved allies."
+      },
+      {
+        "stem": "What policy did Washington follow regarding military service during the Revolution?",
+        "options": [
+          "He barred both free and enslaved Black people from serving",
+          "He allowed enslaved people to serve but not free Black people",
+          "He refused to let enslaved people serve but allowed free Black people to serve",
+          "He allowed all Black people to serve and freed them afterward"
+        ],
+        "correct_index": 2,
+        "source_quote": "Washington, the enslaver of more than two hundred people during the Revolution, refused to let enslaved people serve in the army, although he did allow free Black people to serve.",
+        "explanation": "The passage states he refused enslaved people but allowed free Black people to serve."
+      },
+      {
+        "stem": "What effect did the Revolution have on racial identity in the new United States, according to the passage?",
+        "options": [
+          "It weakened identities based on skin color",
+          "It largely reinforced a racial identity based on skin color",
+          "It replaced racial identity with class identity",
+          "It made ethnic differences the main basis of identity"
+        ],
+        "correct_index": 1,
+        "source_quote": "In the new United States, the Revolution largely reinforced a racial identity based on skin color.",
+        "explanation": "The passage says the Revolution largely reinforced racial identity based on skin color."
+      },
+      {
+        "stem": "What does the passage say united White revolutionaries despite their class and ethnic differences?",
+        "options": [
+          "Support for ending slavery",
+          "Hostility toward both Black and Native Americans",
+          "Loyalty to the British Crown",
+          "A shared commitment to equal rights for all"
+        ],
+        "correct_index": 1,
+        "source_quote": "Indeed, despite their class and ethnic differences, White revolutionaries stood mostly united in their hostility to both Black and Native Americans.",
+        "explanation": "The passage identifies shared hostility toward Black and Native Americans as the unifying factor."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "According to the passage, how did revolutionary leaders differ from the British regarding enslaved allies?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Directly stated; distractors are easy to dismiss."
+    },
+    {
+      "stem": "What policy did Washington follow regarding military service during the Revolution?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Directly stated; option B is a reversal."
+    },
+    {
+      "stem": "What effect did the Revolution have on racial identity in the new United States, according to the passage?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Near-verbatim from passage; distractors weak."
+    },
+    {
+      "stem": "What does the passage say united White revolutionaries despite their class and ethnic differences?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Directly stated; wrong options implausible."
+    }
+  ]
+}

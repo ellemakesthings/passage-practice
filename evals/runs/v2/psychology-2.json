@@ -1,0 +1,122 @@
+{
+  "id": "psychology-2",
+  "subject": "Psychology",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 7021,
+  "gen_cost_usd": 0.013340399999999999,
+  "output": {
+    "questions": [
+      {
+        "stem": "A researcher finds that towns with more ice cream sales also have higher crime rates. Which conclusion is supported by the idea of correlation?",
+        "options": [
+          "Eating ice cream leads people to commit more crimes.",
+          "Higher crime rates cause people to buy more ice cream.",
+          "The two variables must be unrelated, since neither plausibly causes the other.",
+          "Ice cream sales and crime rates move together, but this alone does not show that one causes the other."
+        ],
+        "correct_index": 3,
+        "explanation": "Correlation shows a relationship, not cause and effect; the causal options reverse or assume causation, and the last denies a relationship that was observed.",
+        "source_quote": "this relationship does not necessarily imply cause and effect."
+      },
+      {
+        "stem": "What does it mean when two variables are correlated?",
+        "options": [
+          "A change in one variable produces the change in the other.",
+          "The two variables always have identical values.",
+          "The two variables change in step with each other.",
+          "One variable is controlled by the researcher while the other is measured."
+        ],
+        "correct_index": 2,
+        "explanation": "Correlation just means that as one changes, so does the other; the causal option is the common misconception.",
+        "source_quote": "When two variables are correlated, it simply means that as one variable changes, so does the other."
+      },
+      {
+        "stem": "Which pair of features of a relationship does a correlation coefficient describe?",
+        "options": [
+          "Its cause and its effect",
+          "Its strength and its direction",
+          "Its timing and its duration",
+          "Its size and its probability of being causal"
+        ],
+        "correct_index": 1,
+        "explanation": "The coefficient indicates strength and direction; it does not identify cause and effect.",
+        "source_quote": "A correlation coefficient is a number from -1 to +1 that indicates the strength and direction of the relationship between variables."
+      },
+      {
+        "stem": "A student calculates a correlation coefficient and gets r = 1.6. What should the student conclude?",
+        "options": [
+          "A mistake was made, because r cannot go beyond the range of -1 to +1.",
+          "The relationship is extremely strong and positive.",
+          "The relationship is extremely strong and causal.",
+          "The relationship is weaker than one with r = 1."
+        ],
+        "correct_index": 0,
+        "explanation": "Coefficients fall between -1 and +1, so 1.6 is impossible; the 'very strong' options ignore that limit.",
+        "source_quote": "A correlation coefficient is a number from -1 to +1"
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "A researcher finds that towns with more ice cream sales also have higher crime rates. Which conclusion is supported by the idea of correlation?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 4,
+      "note": "Clear; C is somewhat weak but fine."
+    },
+    {
+      "stem": "What does it mean when two variables are correlated?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 4,
+      "note": "Passage says as one changes, so does the other; 'in step' is a paraphrase, acceptable."
+    },
+    {
+      "stem": "Which pair of features of a relationship does a correlation coefficient describe?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Straightforward recall; D is a mild tempting distractor."
+    },
+    {
+      "stem": "A student calculates a correlation coefficient and gets r = 1.6. What should the student conclude?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 4,
+      "note": "Passage gives range -1 to +1, so 1.6 is impossible; sound."
+    }
+  ]
+}

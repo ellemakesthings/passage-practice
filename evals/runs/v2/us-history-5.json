@@ -1,0 +1,122 @@
+{
+  "id": "us-history-5",
+  "subject": "U.S. History",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 8740,
+  "gen_cost_usd": 0.0138158,
+  "output": {
+    "questions": [
+      {
+        "stem": "How did revolutionary leaders' treatment of enslaved people who supported the Patriot cause differ from the British approach?",
+        "options": [
+          "Patriot leaders freed such allies only when they had served in combat units.",
+          "Patriot leaders did not routinely free such allies, whereas the British did so as a matter of course.",
+          "Patriot leaders freed such allies automatically, whereas the British refused to do so.",
+          "Both sides freed allies routinely, but the British did so earlier in the war."
+        ],
+        "correct_index": 1,
+        "explanation": "Patriots did not automatically free allies, unlike the British; the option reversing this misreads the contrast, and the combat option invents a rule.",
+        "source_quote": "revolutionary leaders—unlike the British—did not grant these allies their freedom as a matter of course."
+      },
+      {
+        "stem": "Which policy of Washington's army is described?",
+        "options": [
+          "It admitted enslaved people but barred free Black people.",
+          "It barred all Black people, whether enslaved or free.",
+          "It admitted free Black people but barred enslaved people.",
+          "It admitted enslaved people only if their enslavers freed them in wills."
+        ],
+        "correct_index": 2,
+        "explanation": "Washington refused enslaved recruits but allowed free Black men to serve; the 'all Black people' option ignores the free exception.",
+        "source_quote": "refused to let enslaved people serve in the army, although he did allow free Black people to serve."
+      },
+      {
+        "stem": "What change in racial identity did the Revolution produce in the new United States?",
+        "options": [
+          "Racial identity became less tied to skin color as class differences mattered more.",
+          "Racial identity came to depend mainly on ethnic origin among White people.",
+          "Racial identity became fixed only in the South, where enslavement was concentrated.",
+          "Racial identity based on skin color was strengthened, linking whiteness to freedom and Blackness to servitude."
+        ],
+        "correct_index": 3,
+        "explanation": "The Revolution reinforced color-based identity; the class-focused option reverses this since class differences did not divide White revolutionaries on this issue.",
+        "source_quote": "In the new United States, the Revolution largely reinforced a racial identity based on skin color."
+      },
+      {
+        "stem": "A historian argues that class and ethnic divisions among White revolutionaries prevented a shared attitude toward non-White groups. How does the passage's account challenge this?",
+        "options": [
+          "White revolutionaries were mostly united in hostility toward Black and Native Americans despite those differences.",
+          "White revolutionaries divided over Native Americans but agreed about Black Americans.",
+          "Class differences led wealthy revolutionaries to free more enslaved people than poor ones did.",
+          "Ethnic differences determined which Whites gained power in the new nation."
+        ],
+        "correct_index": 0,
+        "explanation": "Despite class and ethnic differences, White revolutionaries largely shared hostility; the other options add claims the text does not make.",
+        "source_quote": "Indeed, despite their class and ethnic differences, White revolutionaries stood mostly united in their hostility to both Black and Native Americans."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "How did revolutionary leaders' treatment of enslaved people who supported the Patriot cause differ from the British approach?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Clear; passage implies British freed as a matter of course."
+    },
+    {
+      "stem": "Which policy of Washington's army is described?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Straightforward restatement of the passage."
+    },
+    {
+      "stem": "What change in racial identity did the Revolution produce in the new United States?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Correct option is longer and closely echoes passage wording."
+    },
+    {
+      "stem": "A historian argues that class and ethnic divisions among White revolutionaries prevented a shared attitude toward non-White groups. How does the passage's account challenge this?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Passage says united despite class and ethnic differences; correct."
+    }
+  ]
+}

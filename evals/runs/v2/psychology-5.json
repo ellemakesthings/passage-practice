@@ -1,0 +1,122 @@
+{
+  "id": "psychology-5",
+  "subject": "Psychology",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 13109,
+  "gen_cost_usd": 0.0285442,
+  "output": {
+    "questions": [
+      {
+        "stem": "Which feature best distinguishes a reflex from an instinct?",
+        "options": [
+          "A reflex is learned through repetition, while an instinct is inborn.",
+          "A reflex is controlled by higher brain centers, while an instinct is controlled by the spinal cord.",
+          "A reflex is triggered by a broad range of events, while an instinct responds to one stimulus.",
+          "A reflex is a simple reaction to a specific stimulus involving particular body parts, while an instinct is a more complex whole-organism pattern."
+        ],
+        "correct_index": 3,
+        "explanation": "Reflexes are simpler and localized; the other options reverse the brain-center and trigger-range distinctions or wrongly call reflexes learned.",
+        "source_quote": "They tend to be simpler than instincts, involve the activity of specific body parts and systems (e.g., the knee-jerk reflex and the contraction of the pupil in bright light)"
+      },
+      {
+        "stem": "A newborn turns its head and sucks when its cheek is touched. Why is this classified as a reflex rather than an instinct?",
+        "options": [
+          "It is not present at birth and develops through feeding experience.",
+          "It involves movement of the whole organism in response to seasonal change.",
+          "It is a fairly simple reaction to a specific stimulus involving particular body parts.",
+          "It is triggered by maturation and relies on higher brain centers."
+        ],
+        "correct_index": 2,
+        "explanation": "Reflexes are simple, stimulus-specific reactions; the other options describe instinct features or wrongly say it is learned.",
+        "source_quote": "Reflexes are a motor or neural reaction to a specific stimulus in the environment."
+      },
+      {
+        "stem": "Which pairing of behavior and the brain regions it most involves is consistent with the passage?",
+        "options": [
+          "Migration with the spinal cord and medulla",
+          "Pupil contraction in bright light with the spinal cord and medulla-type primitive centers",
+          "Pupil contraction in bright light with higher brain centers",
+          "Knee-jerk with higher brain centers and whole-body movement"
+        ],
+        "correct_index": 1,
+        "explanation": "Reflexes use more primitive CNS centers; migration, an instinct, uses higher centers, which is what the first option gets backward.",
+        "source_quote": "and involve more primitive centers of the central nervous system (e.g., the spinal cord and the medulla)."
+      },
+      {
+        "stem": "What do salmon spawning upstream, spiders spinning webs, and dogs shaking off water have in common?",
+        "options": [
+          "Each is an innate behavior the organism is born able to perform.",
+          "Each is a reflex involving only specific body parts.",
+          "Each is learned by watching other members of the species.",
+          "Each is triggered only by a change in season."
+        ],
+        "correct_index": 0,
+        "explanation": "The passage says all these are unlearned; the tempting 'reflex' option wrongly assumes innate means reflex only.",
+        "source_quote": "They all are unlearned behaviors."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "Which feature best distinguishes a reflex from an instinct?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Fine; distractors are reversals of passage facts."
+    },
+    {
+      "stem": "A newborn turns its head and sucks when its cheek is touched. Why is this classified as a reflex rather than an instinct?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Rooting reflex not named; passage mentions suckling, so mild inference needed, but answer is clear."
+    },
+    {
+      "stem": "Which pairing of behavior and the brain regions it most involves is consistent with the passage?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Option B wording 'medulla-type' is awkward but correct; others contradict passage."
+    },
+    {
+      "stem": "What do salmon spawning upstream, spiders spinning webs, and dogs shaking off water have in common?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Dog shaking is a reflex and others are instincts, but all are unlearned; A holds."
+    }
+  ]
+}

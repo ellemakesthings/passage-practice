@@ -1,0 +1,122 @@
+{
+  "id": "psychology-1",
+  "subject": "Psychology",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 5683,
+  "gen_cost_usd": 0.010654799999999999,
+  "output": {
+    "questions": [
+      {
+        "stem": "According to the passage, what is psychology?",
+        "options": [
+          "The study of observable behavior only",
+          "The scientific study of the mind and behavior",
+          "The philosophical debate about consciousness",
+          "The treatment of mental disorders"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage defines psychology as the scientific study of the mind and behavior.",
+        "source_quote": "Psychology refers to the scientific study of the mind and behavior."
+      },
+      {
+        "stem": "What is a hypothesis, as described in the passage?",
+        "options": [
+          "A broad explanation consistently supported by evidence over time",
+          "A tentative explanation proposed to explain a phenomenon",
+          "A published report of experimental results",
+          "A repeated observation of a natural event"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage calls a hypothesis a tentative explanation for a phenomenon.",
+        "source_quote": "will propose a tentative explanation, called a hypothesis, to explain the phenomenon."
+      },
+      {
+        "stem": "How does the passage describe a scientific theory?",
+        "options": [
+          "An untested guess about how something happens",
+          "A single experiment that confirms a hypothesis",
+          "A broad explanation supported by evidence over time",
+          "An opinion held by a group of researchers"
+        ],
+        "correct_index": 2,
+        "explanation": "A theory is a broad explanation or group of explanations consistently supported by evidence over time.",
+        "source_quote": "A hypothesis should fit into the context of a scientific theory, which is a broad explanation or group of explanations for some aspect of the natural world that is consistently supported by evidence over time."
+      },
+      {
+        "stem": "Why are research results published or presented at conferences, according to the passage?",
+        "options": [
+          "So others can replicate or build on the results",
+          "So the hypothesis can be turned into a theory automatically",
+          "So researchers can avoid testing their hypotheses",
+          "So the results can replace earlier theories"
+        ],
+        "correct_index": 0,
+        "explanation": "The passage says results are shared so others can replicate or build on them.",
+        "source_quote": "Those results are then published or presented at research conferences so that others can replicate or build on the results."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "According to the passage, what is psychology?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": ""
+    },
+    {
+      "stem": "What is a hypothesis, as described in the passage?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 4,
+      "note": "Option A is the theory definition, a good distractor."
+    },
+    {
+      "stem": "How does the passage describe a scientific theory?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Correct answer nearly verbatim from the passage."
+    },
+    {
+      "stem": "Why are research results published or presented at conferences, according to the passage?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Distractors are fairly implausible."
+    }
+  ]
+}

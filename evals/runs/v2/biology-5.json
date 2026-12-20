@@ -1,0 +1,122 @@
+{
+  "id": "biology-5",
+  "subject": "Biology",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 14926,
+  "gen_cost_usd": 0.0321554,
+  "output": {
+    "questions": [
+      {
+        "stem": "What happens to the potential energy of a compound when it gives an electron to another compound?",
+        "options": [
+          "Its potential energy rises, while the compound receiving the electron loses potential energy.",
+          "Its potential energy drops, and the receiving compound's energy stays the same.",
+          "Its potential energy drops, while the compound receiving the electron gains potential energy.",
+          "Its potential energy stays the same, since the electron's energy is lost to the cytoplasm."
+        ],
+        "correct_index": 2,
+        "explanation": "The oxidized compound loses potential energy and the reduced compound gains it; the reversed option confuses oxidation with reduction.",
+        "source_quote": "The shift of an electron from one compound to another removes some potential energy from the first compound (the oxidized compound) and increases the potential energy of the second compound (the reduced compound)."
+      },
+      {
+        "stem": "A student claims that an electron removed from a molecule during oxidation floats free in the cytoplasm until needed. Why is this claim wrong?",
+        "options": [
+          "The electron is at once turned into heat and released from the cell.",
+          "The electron is passed to a second compound, which becomes reduced.",
+          "The electron goes back to the original molecule when energy is needed.",
+          "The electron is destroyed, and its energy is kept in the cytoplasm."
+        ],
+        "correct_index": 1,
+        "explanation": "The electron is shifted to another compound, reducing it; the other options invent fates the text does not describe.",
+        "source_quote": "However, the electron (sometimes as part of a hydrogen atom) does not remain unbonded in the cytoplasm of a cell."
+      },
+      {
+        "stem": "Why is it advantageous for cells to move energy as high-energy electrons passed between molecules?",
+        "options": [
+          "Energy can be handled in small increments instead of one damaging release.",
+          "Cells can avoid oxidizing compounds during metabolism.",
+          "Each transferred electron carries more energy than the last.",
+          "Energy can be stored in the cytoplasm as free electrons."
+        ],
+        "correct_index": 0,
+        "explanation": "Incremental transfer avoids a single destructive burst; free electrons in the cytoplasm are ruled out by the text.",
+        "source_quote": "The transfer of energy in the form of high-energy electrons allows the cell to transfer and use energy in an incremental fashion—in small packages rather than in a single, destructive burst."
+      },
+      {
+        "stem": "To follow how energy is extracted from food through a metabolic pathway, what would you track?",
+        "options": [
+          "The buildup of free electrons in the cytoplasm",
+          "The total number of atoms in each food molecule",
+          "The single large burst of energy released at the start",
+          "The movement of electrons from compound to compound"
+        ],
+        "correct_index": 3,
+        "explanation": "Tracking energy transfers means tracking electrons through pathways; a single burst is the opposite of what cells do.",
+        "source_quote": "you will see that as you track the path of the transfers, you are tracking the path of electrons moving through metabolic pathways."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "What happens to the potential energy of a compound when it gives an electron to another compound?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Clear from passage; distractors are straightforward reversals."
+    },
+    {
+      "stem": "A student claims that an electron removed from a molecule during oxidation floats free in the cytoplasm until needed. Why is this claim wrong?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Passage says electron shifts to a second compound, reducing it; other options are invented."
+    },
+    {
+      "stem": "Why is it advantageous for cells to move energy as high-energy electrons passed between molecules?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Matches 'small packages rather than a single, destructive burst'."
+    },
+    {
+      "stem": "To follow how energy is extracted from food through a metabolic pathway, what would you track?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Passage says tracking transfers means tracking electrons moving through pathways."
+    }
+  ]
+}

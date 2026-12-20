@@ -1,0 +1,122 @@
+{
+  "id": "biology-2",
+  "subject": "Biology",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 6468,
+  "gen_cost_usd": 0.013964,
+  "output": {
+    "questions": [
+      {
+        "stem": "According to the passage, why do athletes often \"carb-load\" before important competitions?",
+        "options": [
+          "To lose weight before the event",
+          "To ensure they have enough energy to compete at a high level",
+          "To build muscle mass quickly",
+          "To reduce the amount of glucose in their bodies"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage says athletes carb-load to ensure they have enough energy to compete at a high level.",
+        "source_quote": "Athletes, in contrast, often “carb-load” before important competitions to ensure that they have enough energy to compete at a high level."
+      },
+      {
+        "stem": "Which of the following is described in the passage as a simple sugar that is a component of starch?",
+        "options": [
+          "Glucose",
+          "Grain",
+          "Protein",
+          "Macromolecule"
+        ],
+        "correct_index": 0,
+        "explanation": "The passage identifies glucose as a simple sugar that is a component of starch.",
+        "source_quote": "Grains, fruits, and vegetables are all natural carbohydrate sources that provide energy to the body, particularly through glucose, a simple sugar that is a component of starch and an ingredient in many staple foods."
+      },
+      {
+        "stem": "Why does the passage mention people who follow \"low-carb\" diets?",
+        "options": [
+          "To show that carbohydrates are not part of a healthy diet",
+          "To contrast their approach with that of athletes who \"carb-load\"",
+          "To explain how glucose is made in plants",
+          "To argue that carbohydrates cause weight gain in all people"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage uses \"in contrast\" to set low-carb dieters against athletes who carb-load, showing familiarity with carbohydrates.",
+        "source_quote": "To lose weight, some individuals adhere to “low-carb” diets."
+      },
+      {
+        "stem": "What does the passage suggest about the role of carbohydrates beyond providing energy?",
+        "options": [
+          "They have no other functions",
+          "They function only in plants",
+          "They have other important functions in humans, animals, and plants",
+          "They are important only to athletes"
+        ],
+        "correct_index": 2,
+        "explanation": "The final sentence states carbohydrates have other important functions in humans, animals, and plants.",
+        "source_quote": "Carbohydrates also have other important functions in humans, animals, and plants."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "According to the passage, why do athletes often \"carb-load\" before important competitions?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Directly stated; distractors are easy to dismiss."
+    },
+    {
+      "stem": "Which of the following is described in the passage as a simple sugar that is a component of starch?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 1,
+      "note": "Trivial; the other options are not sugars and are clearly wrong."
+    },
+    {
+      "stem": "Why does the passage mention people who follow \"low-carb\" diets?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "The passage uses 'in contrast', so the answer is supported; options A and D overreach."
+    },
+    {
+      "stem": "What does the passage suggest about the role of carbohydrates beyond providing energy?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "The correct option repeats the passage's last sentence; the distractors are absolutes and easy to eliminate."
+    }
+  ]
+}

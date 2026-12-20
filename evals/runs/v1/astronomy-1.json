@@ -1,0 +1,122 @@
+{
+  "id": "astronomy-1",
+  "subject": "Astronomy",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 6884,
+  "gen_cost_usd": 0.012042800000000001,
+  "output": {
+    "questions": [
+      {
+        "stem": "According to the passage, what is a hypothesis?",
+        "options": [
+          "A new model or idea when it is first proposed",
+          "A fully tested part of the standard astronomical models",
+          "A law that has been proven by decades of observation",
+          "An observation made with advanced technology"
+        ],
+        "correct_index": 0,
+        "source_quote": "When they are first proposed, new models or ideas are sometimes called hypotheses.",
+        "explanation": "The passage says new models or ideas are called hypotheses when first proposed."
+      },
+      {
+        "stem": "What does the passage say about the idea that astronomy has no new hypotheses left to explore?",
+        "options": [
+          "It is mostly true, since the important discoveries are done",
+          "It is true only for the study of dark energy",
+          "It is false, because many recent hypotheses are still being discussed",
+          "It is unknowable until better technology exists"
+        ],
+        "correct_index": 2,
+        "source_quote": "You may think there can be no new hypotheses in a science such as astronomy—that everything important has already been learned. Nothing could be further from the truth.",
+        "explanation": "The author rejects this view and notes that recent, sometimes controversial, hypotheses exist."
+      },
+      {
+        "stem": "Which statement about dark energy is supported by the passage?",
+        "options": [
+          "Scientists have fully explained what dark energy is",
+          "Evidence suggests dark energy makes up most of the universe, but its nature is unexplained",
+          "Dark energy has been shown to be a small part of the universe",
+          "Dark energy has been fully incorporated into standard models as visible matter"
+        ],
+        "correct_index": 1,
+        "source_quote": "And while the evidence is strong that vast quantities of invisible “dark energy” make up the bulk of the universe, scientists have no convincing explanation for what the dark energy actually is.",
+        "explanation": "The passage pairs strong evidence for dark energy's abundance with no convincing explanation of its nature."
+      },
+      {
+        "stem": "Why does the passage say new hypotheses should not yet be fully incorporated into standard astronomical models?",
+        "options": [
+          "They are usually proven wrong by astronomers",
+          "They need further testing, which requires difficult observations",
+          "They concern only objects that cannot be seen",
+          "They are not of interest to scientists"
+        ],
+        "correct_index": 1,
+        "source_quote": "Resolving these issues will require difficult observations done at the forefront of our technology, and all such hypotheses need further testing before we incorporate them fully into our standard astronomical models.",
+        "explanation": "The passage states hypotheses need further testing, using difficult observations, before being fully incorporated."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "According to the passage, what is a hypothesis?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Straightforward; distractors are clearly contrary to the passage."
+    },
+    {
+      "stem": "What does the passage say about the idea that astronomy has no new hypotheses left to explore?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Passage says 'nothing could be further from the truth' and cites examples; distractors weak."
+    },
+    {
+      "stem": "Which statement about dark energy is supported by the passage?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Clear match to the passage; wrong options are easy to dismiss."
+    },
+    {
+      "stem": "Why does the passage say new hypotheses should not yet be fully incorporated into standard astronomical models?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Passage says they need further testing via difficult observations; distractors are obviously off."
+    }
+  ]
+}

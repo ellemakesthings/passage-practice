@@ -1,0 +1,122 @@
+{
+  "id": "us-history-1",
+  "subject": "U.S. History",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 7417,
+  "gen_cost_usd": 0.012575800000000002,
+  "output": {
+    "questions": [
+      {
+        "stem": "According to the migration theory described, why did the earliest people cross Beringia?",
+        "options": [
+          "They were fleeing rising waters from melting glaciers.",
+          "They were seeking to build urban civilizations.",
+          "They were following the coastline by boat.",
+          "They were searching for food."
+        ],
+        "correct_index": 3,
+        "explanation": "The first migrants crossed seeking food; fleeing floods is wrong because the water rose only after the glaciers melted, ending the bridge.",
+        "source_quote": "The first inhabitants of what would be named the Americas migrated across this bridge in search of food."
+      },
+      {
+        "stem": "What event turned the land connection between Asia and North America into the Bering Strait?",
+        "options": [
+          "Melting glaciers raised water levels that covered Beringia.",
+          "Settlers moved south and left the land bridge empty.",
+          "A shift in genetic markers separated the two populations.",
+          "Later boat travel wore away the land over time."
+        ],
+        "correct_index": 0,
+        "explanation": "Glacial melt flooded Beringia; boat travel came after the strait existed, not as its cause.",
+        "source_quote": "When the glaciers melted, water engulfed Beringia, and the Bering Strait was formed."
+      },
+      {
+        "stem": "How does the shared Y chromosome marker between Asians and Native Americans relate to the migration theory?",
+        "options": [
+          "It proves that Native origin stories are inaccurate.",
+          "It makes the theory of migration from Asia more believable.",
+          "It shows that Aztec civilization began in Asia.",
+          "It shows that migrants traveled only by land."
+        ],
+        "correct_index": 1,
+        "explanation": "The shared marker lends credibility to the theory; it doesn't prove anything about origin stories or the route taken.",
+        "source_quote": "(The fact that Asians and Native Americans share genetic markers on a Y chromosome lends credibility to this migration theory.)"
+      },
+      {
+        "stem": "A researcher finds evidence of ancient campsites along the Pacific shoreline of South America. Which idea from the text would this finding best support?",
+        "options": [
+          "Migrants reached South America only after the Bering Strait formed.",
+          "Woodland cultures of eastern North America developed before the Aztecs.",
+          "Settlers traveling south may have used water routes as well as overland ones.",
+          "Native nations originated in South America and moved north."
+        ],
+        "correct_index": 2,
+        "explanation": "Coastal evidence fits the suggestion that migrants traveled down the west coast by water and land; the other options are not claimed.",
+        "source_quote": "Recent research along the west coast of South America suggests that migrant populations may have traveled down this coast by water as well as by land."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "According to the migration theory described, why did the earliest people cross Beringia?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Clear; passage says 'in search of food'."
+    },
+    {
+      "stem": "What event turned the land connection between Asia and North America into the Bering Strait?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Clear; glaciers melted and water engulfed Beringia."
+    },
+    {
+      "stem": "How does the shared Y chromosome marker between Asians and Native Americans relate to the migration theory?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Passage says it lends credibility to the theory."
+    },
+    {
+      "stem": "A researcher finds evidence of ancient campsites along the Pacific shoreline of South America. Which idea from the text would this finding best support?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Matches the passage's west coast research sentence; the distractors are mostly easy to dismiss."
+    }
+  ]
+}

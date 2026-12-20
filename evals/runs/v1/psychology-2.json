@@ -1,0 +1,122 @@
+{
+  "id": "psychology-2",
+  "subject": "Psychology",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 5218,
+  "gen_cost_usd": 0.0093108,
+  "output": {
+    "questions": [
+      {
+        "stem": "According to the passage, what does correlation between two variables mean?",
+        "options": [
+          "One variable causes the other to change",
+          "There is a relationship between the variables, but not necessarily cause and effect",
+          "The variables are completely unrelated",
+          "The variables always change by the same amount"
+        ],
+        "correct_index": 1,
+        "source_quote": "Correlation means that there is a relationship between two or more variables (such as ice cream consumption and crime), but this relationship does not necessarily imply cause and effect.",
+        "explanation": "The passage defines correlation as a relationship that does not necessarily imply cause and effect."
+      },
+      {
+        "stem": "What is the range of possible values for a correlation coefficient?",
+        "options": [
+          "0 to 1",
+          "-1 to +1",
+          "-10 to +10",
+          "0 to 100"
+        ],
+        "correct_index": 1,
+        "source_quote": "A correlation coefficient is a number from -1 to +1 that indicates the strength and direction of the relationship between variables.",
+        "explanation": "The passage states the coefficient ranges from -1 to +1."
+      },
+      {
+        "stem": "Which two characteristics of a relationship does the correlation coefficient indicate?",
+        "options": [
+          "Cause and effect",
+          "Strength and direction",
+          "Speed and timing",
+          "Frequency and size of the sample"
+        ],
+        "correct_index": 1,
+        "source_quote": "A correlation coefficient is a number from -1 to +1 that indicates the strength and direction of the relationship between variables.",
+        "explanation": "The passage says the coefficient shows strength and direction."
+      },
+      {
+        "stem": "Which letter usually represents the correlation coefficient?",
+        "options": [
+          "c",
+          "p",
+          "r",
+          "x"
+        ],
+        "correct_index": 2,
+        "source_quote": "The correlation coefficient is usually represented by the letter r.",
+        "explanation": "The passage states it is usually represented by r."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "According to the passage, what does correlation between two variables mean?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": ""
+    },
+    {
+      "stem": "What is the range of possible values for a correlation coefficient?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Option A is a plausible trap, but others are weak."
+    },
+    {
+      "stem": "Which two characteristics of a relationship does the correlation coefficient indicate?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Cause and effect is a tempting distractor."
+    },
+    {
+      "stem": "Which letter usually represents the correlation coefficient?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Distractors are arbitrary letters; only p has some outside-knowledge pull."
+    }
+  ]
+}

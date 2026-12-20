@@ -1,0 +1,122 @@
+{
+  "id": "psychology-4",
+  "subject": "Psychology",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 12769,
+  "gen_cost_usd": 0.0275188,
+  "output": {
+    "questions": [
+      {
+        "stem": "Which description best characterizes the mental state of a person who is hypnotized?",
+        "options": [
+          "Intense inward focus with little notice paid to the surroundings",
+          "Deep sleep in which the person is unaware of any suggestions",
+          "Broad awareness of every sight and sound in the room",
+          "Heightened alertness directed mainly toward the clinician's movements"
+        ],
+        "correct_index": 0,
+        "explanation": "Hypnosis is extreme self-focus with minimal attention to external stimuli; the sleep option confuses hypnosis with unconsciousness.",
+        "source_quote": "Hypnosis is a state of extreme self-focus and attention in which minimal attention is given to external stimuli."
+      },
+      {
+        "stem": "A clinician wants to use hypnosis to change how a patient perceives chronic discomfort. Which approach matches the therapeutic use described?",
+        "options": [
+          "Administering sedating drugs until the patient stops responding to stimuli",
+          "Using relaxation and suggestion to try to shift the patient's thoughts and perceptions",
+          "Having the patient recall early memories in detail without any guidance",
+          "Asking the patient to focus attention on every external stimulus in the room"
+        ],
+        "correct_index": 1,
+        "explanation": "Clinicians use relaxation and suggestion to alter thoughts and perceptions; the external-stimuli option reverses the attentional focus of hypnosis.",
+        "source_quote": "In the therapeutic setting, a clinician may use relaxation and suggestion in an attempt to alter the thoughts and perceptions of a patient."
+      },
+      {
+        "stem": "Two patients undergo the same hypnosis procedure. One is highly receptive to suggestion and the other is not. What is the most likely outcome?",
+        "options": [
+          "Both benefit equally, because the clinician's technique determines success",
+          "The less receptive patient benefits more, since they pay closer attention",
+          "Neither benefits, since hypnosis has no measurable effect",
+          "The more receptive patient is likelier to benefit substantially"
+        ],
+        "correct_index": 3,
+        "explanation": "Hypnosis is most effective for people especially open to suggestion; the equal-benefit option ignores individual differences.",
+        "source_quote": "For individuals who are especially open to the power of suggestion, hypnosis can prove to be a very effective technique"
+      },
+      {
+        "stem": "What do brain imaging studies indicate about hypnotic states?",
+        "options": [
+          "They produce changes limited to a single region of the brain",
+          "They show no difference from ordinary waking brain activity",
+          "They are linked to widespread alterations in brain functioning",
+          "They match the brain activity seen only during relaxation"
+        ],
+        "correct_index": 2,
+        "explanation": "Imaging shows global changes in brain functioning; the single-region option contradicts 'global'.",
+        "source_quote": "brain imaging studies have demonstrated that hypnotic states are associated with global changes in brain functioning"
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "Which description best characterizes the mental state of a person who is hypnotized?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": ""
+    },
+    {
+      "stem": "A clinician wants to use hypnosis to change how a patient perceives chronic discomfort. Which approach matches the therapeutic use described?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Stem's 'chronic discomfort' is not in passage but the approach still matches."
+    },
+    {
+      "stem": "Two patients undergo the same hypnosis procedure. One is highly receptive to suggestion and the other is not. What is the most likely outcome?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Passage says effective for those open to suggestion; 'likelier' is a mild inference."
+    },
+    {
+      "stem": "What do brain imaging studies indicate about hypnotic states?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Correct option paraphrases 'global changes'; distractors are fairly easy to dismiss."
+    }
+  ]
+}

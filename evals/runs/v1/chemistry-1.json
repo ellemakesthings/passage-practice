@@ -1,0 +1,122 @@
+{
+  "id": "chemistry-1",
+  "subject": "Chemistry",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 5089,
+  "gen_cost_usd": 0.0099788,
+  "output": {
+    "questions": [
+      {
+        "stem": "According to the passage, what was the earliest activity that marked humans beginning to practice chemistry?",
+        "options": [
+          "Distilling alcohol",
+          "Learning to control fire and use it to cook, make pottery, and smelt metals",
+          "Extracting dyes from plants and animals",
+          "Mixing alkalis with fats"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage's first sentence says humans began practicing chemistry when they learned to control fire.",
+        "source_quote": "Humans began to practice chemistry when they learned to control fire and use it to cook, make pottery, and smelt metals."
+      },
+      {
+        "stem": "Which pair of metals does the passage say was combined to make bronze?",
+        "options": [
+          "Iron and copper",
+          "Copper and tin",
+          "Tin and iron",
+          "Copper and aloe"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage states copper and tin were mixed to make bronze.",
+        "source_quote": "Metals were combined to form alloys—for example, copper and tin were mixed together to make bronze—and more elaborate smelting techniques produced iron."
+      },
+      {
+        "stem": "According to the passage, how were soaps prepared?",
+        "options": [
+          "By distilling alcohol",
+          "By fermenting plant matter",
+          "By combining alkalis with fats",
+          "By smelting metals with ashes"
+        ],
+        "correct_index": 2,
+        "explanation": "Alkalis from ashes were combined with fats to make soaps.",
+        "source_quote": "Alkalis were extracted from ashes, and soaps were prepared by combining these alkalis with fats."
+      },
+      {
+        "stem": "Which process was used to purify alcohol after it was produced by fermentation?",
+        "options": [
+          "Distillation",
+          "Smelting",
+          "Extraction",
+          "Alloying"
+        ],
+        "correct_index": 0,
+        "explanation": "The passage says alcohol was purified by distillation.",
+        "source_quote": "Alcohol was produced by fermentation and purified by distillation."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "According to the passage, what was the earliest activity that marked humans beginning to practice chemistry?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Passage says humans began chemistry when they learned to control fire; 'earliest' is slightly loose but fine."
+    },
+    {
+      "stem": "Which pair of metals does the passage say was combined to make bronze?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Straightforward recall; 'Copper and aloe' is silly."
+    },
+    {
+      "stem": "According to the passage, how were soaps prepared?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Direct recall; distractors reuse passage terms."
+    },
+    {
+      "stem": "Which process was used to purify alcohol after it was produced by fermentation?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Direct recall; distractors are other passage terms."
+    }
+  ]
+}

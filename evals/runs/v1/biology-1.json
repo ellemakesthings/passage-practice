@@ -1,0 +1,122 @@
+{
+  "id": "biology-1",
+  "subject": "Biology",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 6068,
+  "gen_cost_usd": 0.013489999999999999,
+  "output": {
+    "questions": [
+      {
+        "stem": "According to the passage, what is a hypothesis?",
+        "options": [
+          "A suggested explanation for an event that can be tested",
+          "A repeatable experiment that proves a theory",
+          "A proven law describing natural events",
+          "A step in the scientific method that replaces experiments"
+        ],
+        "correct_index": 0,
+        "explanation": "The passage defines a hypothesis as a testable suggested explanation for an event.",
+        "source_quote": "A hypothesis is a suggested explanation for an event, which one can test."
+      },
+      {
+        "stem": "Which aspect of the scientific method does the passage call one of the most important?",
+        "options": [
+          "Publishing results in journals",
+          "Testing hypotheses through repeatable experiments",
+          "Avoiding disciplines such as archaeology",
+          "Defining what science is"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage names testing hypotheses by repeatable experiments as a key aspect.",
+        "source_quote": "one of the most important aspects of this method is the testing of hypotheses by means of repeatable experiments."
+      },
+      {
+        "stem": "Why does the passage say the scientific method is inadequate for determining what science is?",
+        "options": [
+          "It cannot be used in physics or chemistry",
+          "It is not inherent to science",
+          "It is less applicable to disciplines where repeating experiments is difficult",
+          "It does not involve hypotheses"
+        ],
+        "correct_index": 2,
+        "explanation": "The passage says the method applies less well to fields like archaeology, psychology, and geology because experiments are hard to repeat.",
+        "source_quote": "when it comes to disciplines like archaeology, psychology, and geology, the scientific method becomes less applicable as repeating experiments becomes more difficult."
+      },
+      {
+        "stem": "Which pair of disciplines does the passage give as ones where the scientific method is relatively easy to apply?",
+        "options": [
+          "Archaeology and geology",
+          "Psychology and archaeology",
+          "Physics and chemistry",
+          "Geology and physics"
+        ],
+        "correct_index": 2,
+        "explanation": "The passage says it is relatively easy to apply to physics and chemistry.",
+        "source_quote": "it is relatively easy to apply the scientific method to disciplines such as physics and chemistry"
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "According to the passage, what is a hypothesis?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Direct definition in passage; distractors clearly off."
+    },
+    {
+      "stem": "Which aspect of the scientific method does the passage call one of the most important?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Directly stated; distractors are weak."
+    },
+    {
+      "stem": "Why does the passage say the scientific method is inadequate for determining what science is?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Passage's reasoning is somewhat loose but option C matches it; B contradicts the text."
+    },
+    {
+      "stem": "Which pair of disciplines does the passage give as ones where the scientific method is relatively easy to apply?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Clear; option D mixes in physics with geology, which is a plausible skim error."
+    }
+  ]
+}

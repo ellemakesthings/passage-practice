@@ -1,0 +1,122 @@
+{
+  "id": "astronomy-4",
+  "subject": "Astronomy",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 12268,
+  "gen_cost_usd": 0.026015500000000004,
+  "output": {
+    "questions": [
+      {
+        "stem": "A traveler moves from a city near the equator to a city much farther north. What change in seasonal differences should the traveler expect?",
+        "options": [
+          "Seasonal differences become less pronounced",
+          "Seasonal differences stay about the same, but the seasons reverse",
+          "Seasonal differences vanish because the Sun's heat is constant",
+          "Seasonal differences become more pronounced"
+        ],
+        "correct_index": 3,
+        "explanation": "Seasonal contrast grows with distance from the equator; the reversal applies only when crossing hemispheres, which is the tempting option.",
+        "source_quote": "The difference between seasons gets more pronounced the farther north or south from the equator we travel"
+      },
+      {
+        "stem": "If it is winter in Canada, what season would be expected in Australia, in the Southern Hemisphere?",
+        "options": [
+          "Winter, since the whole Earth gets the same seasons at once",
+          "Spring, since the seasons are offset by only a few months",
+          "Summer, since the seasons are opposite in the two hemispheres",
+          "Summer, since Australia is closer to the Sun in December"
+        ],
+        "correct_index": 2,
+        "explanation": "Southern seasons are the opposite of northern ones; the closer-to-the-Sun option is a misconception and not stated.",
+        "source_quote": "the seasons in the Southern Hemisphere are the opposite of what we find on the northern half of Earth."
+      },
+      {
+        "stem": "What basic observation about the Sun's effect leads us to divide the year into seasons?",
+        "options": [
+          "The Sun rises at a different place on the horizon every day",
+          "The Sun's heat reaching us changes noticeably over the course of a year",
+          "The equator receives more sunlight than the midlatitudes",
+          "The Northern and Southern Hemispheres are different in size"
+        ],
+        "correct_index": 1,
+        "explanation": "Seasons are defined by varying heat received from the Sun; the equator comparison is a different point.",
+        "source_quote": "there are significant variations in the heat we receive from the Sun during the course of the year."
+      },
+      {
+        "stem": "A student argues that seasons happen because Earth's distance from the Sun changes, making the whole planet warmer at once. Which observed fact described here is hardest for that idea to explain?",
+        "options": [
+          "Seasons are opposite in the Southern and Northern Hemispheres",
+          "Different seasons have different amounts of sunlight",
+          "Seasons are more pronounced far from the equator",
+          "Most readers live at midlatitudes"
+        ],
+        "correct_index": 0,
+        "explanation": "If the whole planet warmed at once, both hemispheres would share a season; opposite seasons contradict this.",
+        "source_quote": "the seasons in the Southern Hemisphere are the opposite of what we find on the northern half of Earth."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "A traveler moves from a city near the equator to a city much farther north. What change in seasonal differences should the traveler expect?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": ""
+    },
+    {
+      "stem": "If it is winter in Canada, what season would be expected in Australia, in the Southern Hemisphere?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Option D's distance claim is also wrong, but 'opposite' is stated in the passage."
+    },
+    {
+      "stem": "What basic observation about the Sun's effect leads us to divide the year into seasons?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": ""
+    },
+    {
+      "stem": "A student argues that seasons happen because Earth's distance from the Sun changes, making the whole planet warmer at once. Which observed fact described here is hardest for that idea to explain?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 4,
+      "note": "Option C also arguably challenges the idea, but A is the clearest conflict."
+    }
+  ]
+}

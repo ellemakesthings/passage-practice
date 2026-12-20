@@ -1,0 +1,122 @@
+{
+  "id": "biology-3",
+  "subject": "Biology",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 6125,
+  "gen_cost_usd": 0.0116288,
+  "output": {
+    "questions": [
+      {
+        "stem": "Why do scientists often call mitochondria the \"powerhouses\" of the cell?",
+        "options": [
+          "They store the cell's genetic information",
+          "They are responsible for making ATP, the cell's main energy-carrying molecule",
+          "They break down waste products into oxygen",
+          "They absorb sunlight to produce glucose"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage says mitochondria are called powerhouses because they make ATP, the cell's main energy-carrying molecule.",
+        "source_quote": "Scientists often call mitochondria (singular = mitochondrion) “powerhouses” or “energy factories” of both plant and animal cells because they are responsible for making adenosine triphosphate (ATP), the cell’s main energy-carrying molecule."
+      },
+      {
+        "stem": "According to the passage, what does ATP represent for the cell?",
+        "options": [
+          "Long-term stored energy",
+          "Short-term stored energy",
+          "A waste product of respiration",
+          "A source of oxygen"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage states ATP represents the cell's short-term stored energy.",
+        "source_quote": "ATP represents the cell's short-term stored energy."
+      },
+      {
+        "stem": "Which of the following best defines cellular respiration as described in the passage?",
+        "options": [
+          "The process of breathing in oxygen through the lungs",
+          "The process of making ATP using the chemical energy in glucose and other nutrients",
+          "The process of building glucose from carbon dioxide",
+          "The process of moving ATP out of the cell"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage defines cellular respiration as making ATP using chemical energy in glucose and other nutrients.",
+        "source_quote": "Cellular respiration is the process of making ATP using the chemical energy in glucose and other nutrients."
+      },
+      {
+        "stem": "Where does the carbon dioxide you exhale come from, according to the passage?",
+        "options": [
+          "Directly from the oxygen you inhale",
+          "Cellular reactions that produce carbon dioxide as a byproduct",
+          "The conversion of ATP into glucose",
+          "Mitochondria absorbing it from the blood"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage says exhaled CO2 comes from cellular reactions that produce it as a byproduct.",
+        "source_quote": "In fact, the carbon dioxide that you exhale with every breath comes from the cellular reactions that produce carbon dioxide as a byproduct."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "Why do scientists often call mitochondria the \"powerhouses\" of the cell?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Distractors are clearly wrong; correct answer nearly restates the passage."
+    },
+    {
+      "stem": "According to the passage, what does ATP represent for the cell?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Direct lift from passage; 'long-term' is the only tempting distractor."
+    },
+    {
+      "stem": "Which of the following best defines cellular respiration as described in the passage?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Correct option is a verbatim restatement; the others are easy to dismiss."
+    },
+    {
+      "stem": "Where does the carbon dioxide you exhale come from, according to the passage?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Verbatim recall; distractors are weak, though 'directly from oxygen' may tempt some."
+    }
+  ]
+}

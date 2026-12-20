@@ -1,0 +1,122 @@
+{
+  "id": "chemistry-2",
+  "subject": "Chemistry",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 13002,
+  "gen_cost_usd": 0.0269899,
+  "output": {
+    "questions": [
+      {
+        "stem": "Why did Leucippus and Democritus choose the name atomos for their particles?",
+        "options": [
+          "It referred to particles that could not be split into smaller parts.",
+          "It referred to particles that were identical in shape and size.",
+          "It referred to particles that could never move or join together.",
+          "It referred to the four basic substances that make up matter."
+        ],
+        "correct_index": 0,
+        "explanation": "Atomos derives from the Greek word for \"indivisible\"; the distractor about identical shape and size contradicts the claim that atoms differed in shape and size.",
+        "source_quote": "a term derived from the Greek word for “indivisible.”"
+      },
+      {
+        "stem": "A student says that Aristotle and Democritus both believed matter could be divided without limit. How should this be corrected?",
+        "options": [
+          "Both believed in limited division, but Aristotle thought fire was the smallest unit.",
+          "Only Aristotle held that view, while Democritus thought matter had smallest particles.",
+          "Only Democritus held that view, since Aristotle thought matter had a smallest particle.",
+          "Neither held that view, since both thought matter was made of fixed particles."
+        ],
+        "correct_index": 1,
+        "explanation": "Democritus held that atoms were finite, indivisible particles, while Aristotle's view allowed infinite division; the second option reverses the two views.",
+        "source_quote": "Later, Aristotle and others came to the conclusion that matter consisted of various combinations of the four “elements”—fire, earth, air, and water—and could be infinitely divided."
+      },
+      {
+        "stem": "Which description best matches how Democritus pictured atoms?",
+        "options": [
+          "Motionless units that were all identical and could not combine",
+          "Four kinds of particles matching fire, earth, air, and water",
+          "Moving particles of varied shape and size that could join together",
+          "Continuous material that could be divided again and again"
+        ],
+        "correct_index": 2,
+        "explanation": "Atoms were thought to move, vary in shape and size, and join; the fourth option describes Aristotle's view.",
+        "source_quote": "They thought of atoms as moving particles that differed in shape and size, and which could join together."
+      },
+      {
+        "stem": "What limitation does the passage identify in how the Greek philosophers approached atoms and elements?",
+        "options": [
+          "They rejected any explanation of matter's structure.",
+          "They relied on religious texts rather than reasoning.",
+          "They tested their ideas by experiment but recorded the results poorly.",
+          "They treated the ideas as philosophy and did not test them by experiment."
+        ],
+        "correct_index": 3,
+        "explanation": "They treated the ideas as philosophical concepts and apparently never considered experiments; the last option says the opposite.",
+        "source_quote": "Interestingly, these philosophers thought about atoms and “elements” as philosophical concepts, but apparently never considered performing experiments to test their ideas."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "Why did Leucippus and Democritus choose the name atomos for their particles?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Fine; 'indivisible' stated directly."
+    },
+    {
+      "stem": "A student says that Aristotle and Democritus both believed matter could be divided without limit. How should this be corrected?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Clear; passage says Aristotle infinite division, Democritus finite particles."
+    },
+    {
+      "stem": "Which description best matches how Democritus pictured atoms?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Directly stated; D and B are clearly Aristotle-related."
+    },
+    {
+      "stem": "What limitation does the passage identify in how the Greek philosophers approached atoms and elements?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Directly stated; distractors somewhat weak."
+    }
+  ]
+}

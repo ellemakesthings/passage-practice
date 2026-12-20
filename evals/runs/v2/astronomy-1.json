@@ -1,0 +1,122 @@
+{
+  "id": "astronomy-1",
+  "subject": "Astronomy",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 13094,
+  "gen_cost_usd": 0.0271887,
+  "output": {
+    "questions": [
+      {
+        "stem": "What does the term \"hypothesis\" refer to in this context?",
+        "options": [
+          "A model that has been fully tested and built into standard theory",
+          "An observation made with cutting-edge technology",
+          "A model or idea at the stage when it is first put forward",
+          "An explanation that scientists have already rejected"
+        ],
+        "correct_index": 2,
+        "explanation": "Hypotheses are new models or ideas when first proposed; the second option describes the opposite, an established model.",
+        "source_quote": "When they are first proposed, new models or ideas are sometimes called hypotheses."
+      },
+      {
+        "stem": "A student claims astronomy is finished because everything important has already been discovered. Which point best counters this claim?",
+        "options": [
+          "Astronomers have recently stopped using older models in favor of hypotheses",
+          "Open questions remain, such as what dark energy actually is despite strong evidence it exists",
+          "Most astronomical hypotheses have been confirmed and added to standard models",
+          "New technology has made further observation unnecessary"
+        ],
+        "correct_index": 1,
+        "explanation": "Dark energy is evidenced yet unexplained, showing unresolved questions; the third option reverses the passage, which says hypotheses need more testing.",
+        "source_quote": "And while the evidence is strong that vast quantities of invisible “dark energy” make up the bulk of the universe, scientists have no convincing explanation for what the dark energy actually is."
+      },
+      {
+        "stem": "Why are the hypotheses discussed in the textbook not yet fully part of standard astronomical models?",
+        "options": [
+          "They need more testing, which requires difficult observations at the edge of technology",
+          "They concern objects too small to be observed at all",
+          "They have been disproved by recent evidence",
+          "They are accepted by scientists but not yet published in textbooks"
+        ],
+        "correct_index": 0,
+        "explanation": "The passage says further testing via demanding observations is needed; the third option wrongly says they've been disproved.",
+        "source_quote": "Resolving these issues will require difficult observations done at the forefront of our technology, and all such hypotheses need further testing before we incorporate them fully into our standard astronomical models."
+      },
+      {
+        "stem": "Which statement about dark energy is consistent with the text?",
+        "options": [
+          "Scientists agree it is a form of invisible rock and ice",
+          "Scientists doubt it exists but can explain the observations otherwise",
+          "Its nature is understood, but its amount is still debated",
+          "Evidence suggests it makes up most of the universe, but its nature is unexplained"
+        ],
+        "correct_index": 3,
+        "explanation": "Evidence is strong for its large quantity, but no convincing explanation of what it is exists; the last option reverses this.",
+        "source_quote": "the evidence is strong that vast quantities of invisible “dark energy” make up the bulk of the universe"
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "What does the term \"hypothesis\" refer to in this context?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Straightforward definition from first sentence."
+    },
+    {
+      "stem": "A student claims astronomy is finished because everything important has already been discovered. Which point best counters this claim?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Distractors are clearly contradicted by the passage."
+    },
+    {
+      "stem": "Why are the hypotheses discussed in the textbook not yet fully part of standard astronomical models?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Passage says hypotheses need further testing; the other options are unsupported."
+    },
+    {
+      "stem": "Which statement about dark energy is consistent with the text?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Directly matches the dark energy sentence; A is silly."
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "biology-4",
+  "subject": "Biology",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 6359,
+  "gen_cost_usd": 0.012114800000000002,
+  "output": {
+    "questions": [
+      {
+        "stem": "According to the passage, what is the role of clathrin in phagocytosis?",
+        "options": [
+          "It digests the particle inside the vesicle",
+          "It coats the inner surface of the plasma membrane and stabilizes that section",
+          "It merges the vesicle with the lysosome",
+          "It releases the endosome's contents into the extracellular fluid"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage says clathrin coats the inward-facing membrane surface and stabilizes that section.",
+        "source_quote": "In preparation for phagocytosis, a portion of the plasma membrane's inward-facing surface becomes coated with the protein clathrin, which stabilizes this membrane's section."
+      },
+      {
+        "stem": "What happens to clathrin once the vesicle is enclosed within the cell?",
+        "options": [
+          "It disengages from the membrane",
+          "It fuses with the lysosome",
+          "It is released into the extracellular fluid",
+          "It becomes part of the plasma membrane"
+        ],
+        "correct_index": 0,
+        "explanation": "The passage states clathrin disengages from the membrane after the vesicle is enclosed.",
+        "source_quote": "Once the vesicle containing the particle is enclosed within the cell, the clathrin disengages from the membrane and the vesicle merges with a lysosome for breaking down the material in the newly formed compartment (endosome)."
+      },
+      {
+        "stem": "Why does the vesicle merge with a lysosome?",
+        "options": [
+          "To recycle the endosomal membrane",
+          "To break down the material in the newly formed compartment",
+          "To attach clathrin to the membrane",
+          "To extend the membrane around the particle"
+        ],
+        "correct_index": 1,
+        "explanation": "The lysosome merges with the vesicle to break down its contents.",
+        "source_quote": "the vesicle merges with a lysosome for breaking down the material in the newly formed compartment (endosome)."
+      },
+      {
+        "stem": "What happens to the endosome after the nutrients have been extracted?",
+        "options": [
+          "It is destroyed by the lysosome",
+          "It remains in the cytoplasm permanently",
+          "It merges with the plasma membrane and releases its contents outside the cell",
+          "It becomes coated again with clathrin inside the cell"
+        ],
+        "correct_index": 2,
+        "explanation": "The endosome merges with the plasma membrane, releasing its contents, and its membrane rejoins the plasma membrane.",
+        "source_quote": "When accessible nutrients from the vesicular contents' degradation have been extracted, the newly formed endosome merges with the plasma membrane and releases its contents into the extracellular fluid."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "According to the passage, what is the role of clathrin in phagocytosis?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": ""
+    },
+    {
+      "stem": "What happens to clathrin once the vesicle is enclosed within the cell?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": ""
+    },
+    {
+      "stem": "Why does the vesicle merge with a lysosome?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": ""
+    },
+    {
+      "stem": "What happens to the endosome after the nutrients have been extracted?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": ""
+    }
+  ]
+}

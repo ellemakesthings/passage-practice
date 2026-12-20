@@ -1,0 +1,122 @@
+{
+  "id": "astronomy-3",
+  "subject": "Astronomy",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 6282,
+  "gen_cost_usd": 0.0117528,
+  "output": {
+    "questions": [
+      {
+        "stem": "What did Brahe's observations at Hven reveal about the published planetary tables?",
+        "options": [
+          "The planets' positions differed from those given in tables based on Ptolemy's work",
+          "The tables were accurate for the Sun but not the Moon",
+          "The tables matched his observations exactly",
+          "The tables were based on Kepler's calculations"
+        ],
+        "correct_index": 0,
+        "explanation": "The passage says Brahe noted planetary positions varied from the Ptolemy-based tables.",
+        "source_quote": "His extensive and precise observations enabled him to note that the positions of the planets varied from those given in published tables, which were based on the work of Ptolemy."
+      },
+      {
+        "stem": "According to the passage, what limitation did Brahe have despite his valuable data?",
+        "options": [
+          "His instruments were too imprecise",
+          "He could not analyze the data to develop a better model than Ptolemy's",
+          "He refused to record observations of the planets",
+          "He did not have enough years of observations"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage states he lacked the ability to analyze the data and develop a better model.",
+        "source_quote": "These data were extremely valuable, but Brahe didn’t have the ability to analyze them and develop a better model than what Ptolemy had published."
+      },
+      {
+        "stem": "Why did Brahe decide to leave Denmark?",
+        "options": [
+          "He wanted to study mathematics in Prague",
+          "Emperor Rudolf ordered him to leave",
+          "He lost his political base when his patron died",
+          "He had finished his observations at Hven"
+        ],
+        "correct_index": 2,
+        "explanation": "After Frederick II died, Brahe lost his political base and chose to leave.",
+        "source_quote": "When his patron, Frederick II, died in 1597, Brahe lost his political base and decided to leave Denmark."
+      },
+      {
+        "stem": "What role did Johannes Kepler take on in Brahe's final year?",
+        "options": [
+          "Court astronomer to Emperor Rudolf",
+          "Brahe's patron in Denmark",
+          "A young mathematician assisting in analyzing the planetary data",
+          "An official who opposed Brahe"
+        ],
+        "correct_index": 2,
+        "explanation": "Brahe found Kepler to assist him in analyzing his planetary data.",
+        "source_quote": "There, in the year before his death, Brahe found a most able young mathematician, Johannes Kepler, to assist him in analyzing his extensive planetary data."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "What did Brahe's observations at Hven reveal about the published planetary tables?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Distractors are weak; C is directly contradicted."
+    },
+    {
+      "stem": "According to the passage, what limitation did Brahe have despite his valuable data?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Passage says data were precise, so A is obviously wrong."
+    },
+    {
+      "stem": "Why did Brahe decide to leave Denmark?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Clear from the passage; distractors are not very tempting."
+    },
+    {
+      "stem": "What role did Johannes Kepler take on in Brahe's final year?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Straightforward recall; A and B are plainly wrong."
+    }
+  ]
+}

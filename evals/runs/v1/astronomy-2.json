@@ -1,0 +1,122 @@
+{
+  "id": "astronomy-2",
+  "subject": "Astronomy",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 6099,
+  "gen_cost_usd": 0.0106728,
+  "output": {
+    "questions": [
+      {
+        "stem": "According to the passage, what is learning astronomy most like?",
+        "options": [
+          "Learning a new language",
+          "Memorizing a list of dates",
+          "Solving a long math problem",
+          "Building a telescope"
+        ],
+        "correct_index": 0,
+        "source_quote": "Learning astronomy is a little like learning a new language: at first it seems there are so many new expressions that you’ll never master them all, but with practice, you soon develop facility with them.",
+        "explanation": "The passage directly compares learning astronomy to learning a new language."
+      },
+      {
+        "stem": "Why might a new astronomy student feel overwhelmed at the end of the chapter?",
+        "options": [
+          "The chapter had too few topics",
+          "The chapter introduced many topics, new words, and ideas",
+          "The chapter contained no new ideas",
+          "The chapter focused on only one concept"
+        ],
+        "correct_index": 1,
+        "source_quote": "On the other hand, you may be feeling a bit overwhelmed by the number of topics we have covered, and the number of new words and ideas we have introduced.",
+        "explanation": "The passage attributes the overwhelmed feeling to the number of topics, words, and ideas."
+      },
+      {
+        "stem": "What does the passage say will help students master the many new expressions in astronomy?",
+        "options": [
+          "Avoiding difficult topics",
+          "Practice",
+          "Skipping the chapter",
+          "Reading only the vocabulary"
+        ],
+        "correct_index": 1,
+        "source_quote": "at first it seems there are so many new expressions that you’ll never master them all, but with practice, you soon develop facility with them.",
+        "explanation": "The passage says that with practice, students develop facility with the new terms."
+      },
+      {
+        "stem": "What does the passage suggest about the \"mixed emotions\" a new student may have?",
+        "options": [
+          "They will feel only boredom",
+          "They may feel both fascination and eagerness to learn more, along with being overwhelmed",
+          "They will feel only confident",
+          "They will feel angry at the author"
+        ],
+        "correct_index": 1,
+        "source_quote": "On the one hand, you may be fascinated by some of the new ideas you’ve read about and you may be eager to learn more.",
+        "explanation": "The passage pairs fascination and eagerness with feeling overwhelmed, making the emotions mixed."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "According to the passage, what is learning astronomy most like?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Distractors are unrelated to passage and easy to dismiss."
+    },
+    {
+      "stem": "Why might a new astronomy student feel overwhelmed at the end of the chapter?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 1,
+      "note": "Wrong options contradict the passage; obviously wrong."
+    },
+    {
+      "stem": "What does the passage say will help students master the many new expressions in astronomy?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 1,
+      "note": "Distractors are silly (skipping the chapter, avoiding topics)."
+    },
+    {
+      "stem": "What does the passage suggest about the \"mixed emotions\" a new student may have?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 1,
+      "note": "Distractors absurd (only boredom, angry at author); option B is also long and gives itself away."
+    }
+  ]
+}

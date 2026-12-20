@@ -1,0 +1,122 @@
+{
+  "id": "astronomy-4",
+  "subject": "Astronomy",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 5821,
+  "gen_cost_usd": 0.0105548,
+  "output": {
+    "questions": [
+      {
+        "stem": "According to the passage, what is one of the fundamental facts of life at Earth's midlatitudes?",
+        "options": [
+          "The Sun's heat we receive varies significantly over the course of a year",
+          "The Sun delivers the same amount of heat all year",
+          "Day and night are always equal in length",
+          "Temperatures are identical across both hemispheres"
+        ],
+        "correct_index": 0,
+        "explanation": "The passage states there are significant variations in the heat received from the Sun during the year.",
+        "source_quote": "One of the fundamental facts of life at Earth’s midlatitudes, where most of this book’s readers live, is that there are significant variations in the heat we receive from the Sun during the course of the year."
+      },
+      {
+        "stem": "Why do we divide the year into seasons, according to the passage?",
+        "options": [
+          "Because Earth's distance from the Sun never changes",
+          "Because each season has a different amount of sunlight",
+          "Because the Moon's phases change each season",
+          "Because the equator receives no sunlight"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage says seasons are each defined by a different amount of sunlight.",
+        "source_quote": "We thus divide the year into seasons, each with its different amount of sunlight."
+      },
+      {
+        "stem": "How does the difference between seasons change as one travels farther from the equator?",
+        "options": [
+          "It becomes less pronounced",
+          "It disappears entirely",
+          "It becomes more pronounced",
+          "It stays exactly the same"
+        ],
+        "correct_index": 2,
+        "explanation": "The passage says seasonal differences get more pronounced farther north or south of the equator.",
+        "source_quote": "The difference between seasons gets more pronounced the farther north or south from the equator we travel"
+      },
+      {
+        "stem": "How do the seasons in the Southern Hemisphere compare with those in the Northern Hemisphere?",
+        "options": [
+          "They are the same",
+          "They are the opposite",
+          "They are weaker but otherwise identical",
+          "They do not exist"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage states Southern Hemisphere seasons are the opposite of those in the north.",
+        "source_quote": "the seasons in the Southern Hemisphere are the opposite of what we find on the northern half of Earth."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "According to the passage, what is one of the fundamental facts of life at Earth's midlatitudes?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Distractors are obviously wrong; easy lookup."
+    },
+    {
+      "stem": "Why do we divide the year into seasons, according to the passage?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Distractors are silly (Moon phases, no sunlight at equator)."
+    },
+    {
+      "stem": "How does the difference between seasons change as one travels farther from the equator?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Direct restatement; opposite option A is the only mild tempter."
+    },
+    {
+      "stem": "How do the seasons in the Southern Hemisphere compare with those in the Northern Hemisphere?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Direct restatement; distractors weak."
+    }
+  ]
+}

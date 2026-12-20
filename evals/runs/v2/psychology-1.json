@@ -1,0 +1,122 @@
+{
+  "id": "psychology-1",
+  "subject": "Psychology",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 13391,
+  "gen_cost_usd": 0.030203599999999997,
+  "output": {
+    "questions": [
+      {
+        "stem": "A researcher wonders why people remember lists better after sleeping and suggests that sleep strengthens memory traces. In scientific terms, this suggestion is best described as which of the following?",
+        "options": [
+          "A theory, because it explains why something happens",
+          "A replication, because it builds on earlier observations",
+          "A conclusion, because it explains the results of an experiment",
+          "A hypothesis, because it is a tentative explanation for a phenomenon"
+        ],
+        "correct_index": 3,
+        "explanation": "A tentative explanation proposed before testing is a hypothesis; calling it a theory confuses a single untested idea with a broad, well-supported explanation.",
+        "source_quote": "will propose a tentative explanation, called a hypothesis, to explain the phenomenon."
+      },
+      {
+        "stem": "Which statement best captures how a scientific theory differs from a hypothesis?",
+        "options": [
+          "A theory is a guess that has not yet been tested, while a hypothesis is a proven fact",
+          "A theory is a narrow prediction about one experiment, while a hypothesis is a broad account of nature",
+          "A theory is a broad explanation that evidence has repeatedly supported over time, while a hypothesis is a tentative explanation tested within that context",
+          "A theory is an explanation that becomes a hypothesis once enough evidence has accumulated"
+        ],
+        "correct_index": 2,
+        "explanation": "Theories are broad and well supported; the tempting 'untested guess' option reflects the everyday misuse of 'theory'.",
+        "source_quote": "A hypothesis should fit into the context of a scientific theory, which is a broad explanation or group of explanations for some aspect of the natural world that is consistently supported by evidence over time."
+      },
+      {
+        "stem": "Why do researchers publish their results or present them at conferences?",
+        "options": [
+          "So the hypothesis can be turned into a theory by announcement",
+          "So other scientists can repeat the work or extend it",
+          "So the researcher can propose a hypothesis about the findings",
+          "So the experiment can be carried out for the first time"
+        ],
+        "correct_index": 1,
+        "explanation": "Sharing lets others replicate or build on results; the hypothesis is proposed before testing, not after publication.",
+        "source_quote": "Those results are then published or presented at research conferences so that others can replicate or build on the results."
+      },
+      {
+        "stem": "Which sequence correctly orders the steps of the scientific method as described for psychologists?",
+        "options": [
+          "Propose a tentative explanation, test it through observation or experiment, then share the results",
+          "Run an experiment, propose an explanation from the results, then form a theory",
+          "Share results with other researchers, test them, then propose a hypothesis",
+          "Form a theory, publish it, then ask a research question"
+        ],
+        "correct_index": 0,
+        "explanation": "A question leads to a hypothesis, then testing, then sharing; the other orders reverse these steps.",
+        "source_quote": "The researcher then makes observations or carries out an experiment to test the validity of the hypothesis."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "A researcher wonders why people remember lists better after sleeping and suggests that sleep strengthens memory traces. In scientific terms, this suggestion is best described as which of the following?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Clear; the 'theory' distractor is tempting but the passage defines hypothesis as tentative explanation."
+    },
+    {
+      "stem": "Which statement best captures how a scientific theory differs from a hypothesis?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Passage says hypothesis should fit into a theory's context; the answer is supported, though the passage doesn't define the hypothesis/theory contrast in explicit terms."
+    },
+    {
+      "stem": "Why do researchers publish their results or present them at conferences?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Directly stated: so others can replicate or build on the results."
+    },
+    {
+      "stem": "Which sequence correctly orders the steps of the scientific method as described for psychologists?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 4,
+      "note": "Matches the passage order: hypothesis, test, publish."
+    }
+  ]
+}

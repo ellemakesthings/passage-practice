@@ -1,0 +1,122 @@
+{
+  "id": "astronomy-5",
+  "subject": "Astronomy",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 5319,
+  "gen_cost_usd": 0.009946799999999999,
+  "output": {
+    "questions": [
+      {
+        "stem": "According to the passage, when was the cause of magnetism understood?",
+        "options": [
+          "In ancient times",
+          "During the nineteenth century",
+          "Only in the twentieth century",
+          "It is still not understood"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage says the cause was not understood until the nineteenth century.",
+        "source_quote": "Magnetism was well known for much of recorded human history, but its cause was not understood until the nineteenth century."
+      },
+      {
+        "stem": "What did experiments with electric charges show about magnetism?",
+        "options": [
+          "It results from moving charged particles",
+          "It results from stationary charges",
+          "It only occurs in heavy metals",
+          "It is unrelated to electricity"
+        ],
+        "correct_index": 0,
+        "explanation": "The passage states magnetism was the result of moving charged particles.",
+        "source_quote": "Experiments with electric charges demonstrated that magnetism was the result of moving charged particles."
+      },
+      {
+        "stem": "Why is the motion of charges 'clear' in an industrial electromagnet?",
+        "options": [
+          "Electrons spin in the same direction in its atoms",
+          "It uses coils of heavy wire carrying moving charge",
+          "It is bought at a hardware store",
+          "Its atoms are aligned by heat"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage cites coils of heavy wire as the clear example of motion.",
+        "source_quote": "Sometimes, the motion is clear, as in the coils of heavy wire that make an industrial electromagnet."
+      },
+      {
+        "stem": "What makes a hardware-store magnet magnetic, according to the passage?",
+        "options": [
+          "Its electrons are spinning in roughly the same direction",
+          "Its electrons have stopped moving",
+          "Its atoms are coiled like wire",
+          "Its electrons spin in random directions"
+        ],
+        "correct_index": 0,
+        "explanation": "Alignment of the electrons' motion causes the material to become magnetic.",
+        "source_quote": "it is the alignment of their motion that causes the material to become magnetic."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "According to the passage, when was the cause of magnetism understood?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Straightforward; distractors weak."
+    },
+    {
+      "stem": "What did experiments with electric charges show about magnetism?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Easy; distractors obviously wrong."
+    },
+    {
+      "stem": "Why is the motion of charges 'clear' in an industrial electromagnet?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Option A and C draw on the other example, tempting but wrong."
+    },
+    {
+      "stem": "What makes a hardware-store magnet magnetic, according to the passage?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Distractors are clearly contradicted by the passage."
+    }
+  ]
+}

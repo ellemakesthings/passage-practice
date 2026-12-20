@@ -1,0 +1,122 @@
+{
+  "id": "us-history-1",
+  "subject": "U.S. History",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 6067,
+  "gen_cost_usd": 0.010928799999999999,
+  "output": {
+    "questions": [
+      {
+        "stem": "According to the passage, why did the first inhabitants migrate across Beringia?",
+        "options": [
+          "To escape rising water from melting glaciers",
+          "To search for food",
+          "To build urban civilizations",
+          "To trade with South American peoples"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage says the first inhabitants migrated across the bridge in search of food.",
+        "source_quote": "The first inhabitants of what would be named the Americas migrated across this bridge in search of food."
+      },
+      {
+        "stem": "What event led to the formation of the Bering Strait?",
+        "options": [
+          "Settlers crossed by boat",
+          "Glaciers melted and water engulfed Beringia",
+          "Native nations developed origin stories",
+          "Migrants traveled south along the coast"
+        ],
+        "correct_index": 1,
+        "explanation": "Melting glaciers flooded Beringia, forming the strait.",
+        "source_quote": "When the glaciers melted, water engulfed Beringia, and the Bering Strait was formed."
+      },
+      {
+        "stem": "What evidence does the passage offer to support the migration theory?",
+        "options": [
+          "Asians and Native Americans share genetic markers on a Y chromosome",
+          "Native origin stories describe a land bridge",
+          "The Aztec civilization resembled Asian cities",
+          "Glaciers left remains in Mexico City"
+        ],
+        "correct_index": 0,
+        "explanation": "The parenthetical notes shared Y chromosome markers lend credibility to the theory.",
+        "source_quote": "(The fact that Asians and Native Americans share genetic markers on a Y chromosome lends credibility to this migration theory.)"
+      },
+      {
+        "stem": "What does recent research along South America's west coast suggest?",
+        "options": [
+          "Migrants only traveled by land",
+          "Migrants may have traveled down the coast by water as well as by land",
+          "Migrants never reached South America",
+          "Migrants arrived only after the Bering Strait formed"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage states migrants may have traveled by water as well as land.",
+        "source_quote": "Recent research along the west coast of South America suggests that migrant populations may have traveled down this coast by water as well as by land."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "According to the passage, why did the first inhabitants migrate across Beringia?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Straightforward recall; distractors are weak."
+    },
+    {
+      "stem": "What event led to the formation of the Bering Strait?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Direct recall; distractors are clearly unrelated to the cause."
+    },
+    {
+      "stem": "What evidence does the passage offer to support the migration theory?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Direct recall from the parenthetical; distractors are unsupported."
+    },
+    {
+      "stem": "What does recent research along South America's west coast suggest?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Direct recall from the last sentence; distractors are easy to rule out."
+    }
+  ]
+}

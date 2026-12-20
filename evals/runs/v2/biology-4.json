@@ -1,0 +1,122 @@
+{
+  "id": "biology-4",
+  "subject": "Biology",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 8197,
+  "gen_cost_usd": 0.0161544,
+  "output": {
+    "questions": [
+      {
+        "stem": "What role does clathrin play at the start of phagocytosis?",
+        "options": [
+          "It digests the particle once the vesicle forms",
+          "It carries nutrients from the endosome to the cytoplasm",
+          "It fuses the vesicle with the lysosome",
+          "It coats the inner face of a membrane region and steadies it"
+        ],
+        "correct_index": 3,
+        "explanation": "Clathrin coats the inward-facing membrane surface and stabilizes it; digestion is done after lysosome merger, not by clathrin.",
+        "source_quote": "a portion of the plasma membrane's inward-facing surface becomes coated with the protein clathrin, which stabilizes this membrane's section."
+      },
+      {
+        "stem": "A cell engulfs a bacterium. At which point does the clathrin leave the membrane?",
+        "options": [
+          "Before the membrane begins to extend around the particle",
+          "After the vesicle has been fully enclosed within the cell",
+          "After the endosome merges back with the plasma membrane",
+          "After the lysosome has finished breaking down the contents"
+        ],
+        "correct_index": 1,
+        "explanation": "Clathrin disengages once the vesicle is enclosed, before lysosome fusion; later stages are too late.",
+        "source_quote": "Once the vesicle containing the particle is enclosed within the cell, the clathrin disengages from the membrane and the vesicle merges with a lysosome"
+      },
+      {
+        "stem": "Why does the endosome fuse with the plasma membrane at the end of the process?",
+        "options": [
+          "To bring more clathrin to the cell surface for the next particle",
+          "To deliver lysosomal enzymes into the extracellular fluid",
+          "To expel leftover contents outside and return its membrane to the cell surface",
+          "To release the intact particle so it can be re-engulfed"
+        ],
+        "correct_index": 2,
+        "explanation": "After nutrients are extracted, fusion releases contents externally and the membrane is reincorporated; the particle was already degraded.",
+        "source_quote": "the newly formed endosome merges with the plasma membrane and releases its contents into the extracellular fluid. The endosomal membrane again becomes part of the plasma membrane."
+      },
+      {
+        "stem": "Which sequence correctly orders events in phagocytosis?",
+        "options": [
+          "Membrane surrounds particle, vesicle merges with lysosome, nutrients extracted, endosome merges with plasma membrane",
+          "Vesicle merges with lysosome, membrane surrounds particle, nutrients extracted, endosome merges with plasma membrane",
+          "Membrane surrounds particle, nutrients extracted, vesicle merges with lysosome, endosome merges with plasma membrane",
+          "Membrane surrounds particle, vesicle merges with lysosome, endosome merges with plasma membrane, nutrients extracted"
+        ],
+        "correct_index": 0,
+        "explanation": "Enclosure, lysosome fusion and degradation, nutrient extraction, then endosome-membrane fusion; other orders swap digestion and release.",
+        "source_quote": "When accessible nutrients from the vesicular contents' degradation have been extracted, the newly formed endosome merges with the plasma membrane"
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "What role does clathrin play at the start of phagocytosis?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": ""
+    },
+    {
+      "stem": "A cell engulfs a bacterium. At which point does the clathrin leave the membrane?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 4,
+      "note": ""
+    },
+    {
+      "stem": "Why does the endosome fuse with the plasma membrane at the end of the process?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Passage says it releases contents and membrane rejoins; 'leftover' is a mild inference."
+    },
+    {
+      "stem": "Which sequence correctly orders events in phagocytosis?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": ""
+    }
+  ]
+}

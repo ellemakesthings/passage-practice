@@ -1,0 +1,122 @@
+{
+  "id": "chemistry-3",
+  "subject": "Chemistry",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 5619,
+  "gen_cost_usd": 0.0114788,
+  "output": {
+    "questions": [
+      {
+        "stem": "Which form of chromium is described as much more toxic and reasonably soluble in water?",
+        "options": [
+          "Cr(VI)",
+          "Cr(III)",
+          "Both Cr(III) and Cr(VI) equally",
+          "Neither form"
+        ],
+        "correct_index": 0,
+        "explanation": "The passage says Cr(VI) is much more toxic and forms reasonably water-soluble compounds.",
+        "source_quote": "But Cr(VI) is much more toxic and forms compounds that are reasonably soluble in water."
+      },
+      {
+        "stem": "According to the passage, why is Cr(III) considered less hazardous than Cr(VI)?",
+        "options": [
+          "It is not found in the environment",
+          "It forms compounds that are not very soluble in water and has low toxicity",
+          "It is used only in industry",
+          "It damages only the skin"
+        ],
+        "correct_index": 1,
+        "explanation": "Cr(III) has poorly soluble compounds and low toxicity.",
+        "source_quote": "Cr(III), an ingredient of many vitamin and nutritional supplements, forms compounds that are not very soluble in water, and it has low toxicity."
+      },
+      {
+        "stem": "Which of the following is listed as an industrial use of chromium compounds?",
+        "options": [
+          "Preventing corrosion in cooling tower water",
+          "Purifying drinking water",
+          "Manufacturing vitamins only",
+          "Fertilizing soil"
+        ],
+        "correct_index": 0,
+        "explanation": "The passage names corrosion prevention in cooling tower water, as at Hinckley.",
+        "source_quote": "Chromium compounds are widely used in industry, such as for chrome plating, in dye-making, as preservatives, and to prevent corrosion in cooling tower water, as occurred near Hinckley."
+      },
+      {
+        "stem": "Which of the following is named as a body system or organ that can be damaged by exposure to small amounts of Cr(VI)?",
+        "options": [
+          "The skeletal system",
+          "The immune system",
+          "The nervous system",
+          "The reproductive system"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage lists respiratory, gastrointestinal, and immune systems, plus kidneys, liver, blood, and skin.",
+        "source_quote": "Exposure to small amounts of Cr(VI) can lead to damage of the respiratory, gastrointestinal, and immune systems, as well as the kidneys, liver, blood, and skin."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "Which form of chromium is described as much more toxic and reasonably soluble in water?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Straightforward recall; distractors are weak."
+    },
+    {
+      "stem": "According to the passage, why is Cr(III) considered less hazardous than Cr(VI)?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Correct option nearly restates the passage; others are silly."
+    },
+    {
+      "stem": "Which of the following is listed as an industrial use of chromium compounds?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Passage names corrosion prevention in cooling tower water; distractors are not in the passage."
+    },
+    {
+      "stem": "Which of the following is named as a body system or organ that can be damaged by exposure to small amounts of Cr(VI)?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Only the immune system is listed; other systems are plausible but not named."
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "economics-4",
+  "subject": "Economics",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 8004,
+  "gen_cost_usd": 0.012991800000000001,
+  "output": {
+    "questions": [
+      {
+        "stem": "Which description best captures the basic idea of elasticity as the passage presents it?",
+        "options": [
+          "How much the price of a product rises when the quantity supplied falls",
+          "The total amount of a product that buyers purchase at a given price",
+          "The dollar change in quantity demanded after a dollar change in income",
+          "How a percentage change in one variable brings about a percentage change in another variable"
+        ],
+        "correct_index": 3,
+        "explanation": "Elasticity relates percentage changes in two variables; the dollar-change option reverses this to absolute units, which is a tempting near-miss.",
+        "source_quote": "The basic idea of elasticity—how a percentage change in one variable causes a percentage change in another variable—does not just apply to the responsiveness of quantity supplied and quantity demanded to changes in the price of a product."
+      },
+      {
+        "stem": "A economist wants to know how strongly purchases of restaurant meals respond when household earnings rise by 5%. Based on the passage's reasoning, what can she do?",
+        "options": [
+          "Nothing, since elasticity can be calculated only for changes in a product's own price",
+          "Measure it only through the supply side, since earnings affect production costs",
+          "Measure the responsiveness of quantity demanded to income, since income is a determinant of quantity demanded",
+          "Wait until the price of meals changes, because only then is a percentage response defined"
+        ],
+        "correct_index": 2,
+        "explanation": "Elasticity can be measured for any determinant of quantity demanded, including income; the price-only option is the common misconception.",
+        "source_quote": "We can measure elasticity for any determinant of quantity supplied and quantity demanded, not just the price."
+      },
+      {
+        "stem": "Which of the following is identified as a determinant of quantity supplied, in addition to price?",
+        "options": [
+          "Tastes and preferences of consumers",
+          "Cost of production",
+          "Income of buyers",
+          "Prices of related goods in consumption"
+        ],
+        "correct_index": 1,
+        "explanation": "Production cost affects Qs; the other options are determinants of Qd, which is the tempting mix-up.",
+        "source_quote": "Similarly, quantity supplied (Qs) depends on factors such as the cost of production, as well as price."
+      },
+      {
+        "stem": "Why can elasticity be extended beyond price to measures like income elasticity of demand?",
+        "options": [
+          "Because quantity demanded and supplied depend on several factors besides price, and each can change",
+          "Because price changes always cause income to change by the same percentage",
+          "Because income is the only factor that matters once price is held constant",
+          "Because supply and demand are determined by the same set of factors"
+        ],
+        "correct_index": 0,
+        "explanation": "Quantities depend on multiple determinants, so responsiveness to each can be measured; the last option wrongly merges supply and demand determinants.",
+        "source_quote": "Recall that quantity demanded (Qd) depends on income, tastes and preferences, the prices of related goods, and so on, as well as price."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "Which description best captures the basic idea of elasticity as the passage presents it?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Straightforward restatement; distractors are clearly off."
+    },
+    {
+      "stem": "A economist wants to know how strongly purchases of restaurant meals respond when household earnings rise by 5%. Based on the passage's reasoning, what can she do?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Minor grammar 'A economist'; passage supports C by extension."
+    },
+    {
+      "stem": "Which of the following is identified as a determinant of quantity supplied, in addition to price?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Other options are demand determinants, which makes them reasonable distractors."
+    },
+    {
+      "stem": "Why can elasticity be extended beyond price to measures like income elasticity of demand?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "A is the passage's reasoning; D is wrong but somewhat tempting."
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "economics-3",
+  "subject": "Economics",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 5940,
+  "gen_cost_usd": 0.0110028,
+  "output": {
+    "questions": [
+      {
+        "stem": "In the passage's example, what is the situation in the nurse labor market when the salary is $90,000 per year?",
+        "options": [
+          "Excess demand, because employers want to hire more nurses than are available",
+          "Excess supply, because more people want to work as nurses than employers want to hire",
+          "Equilibrium, because the number of workers and jobs are equal",
+          "Excess demand, because nurses want higher pay"
+        ],
+        "correct_index": 1,
+        "explanation": "At $90,000, 45,000 people want to work but employers want only 40,000, so there is a surplus of labor.",
+        "source_quote": "At that above-equilibrium salary, excess supply or a surplus results."
+      },
+      {
+        "stem": "How many nurses do employers want to hire at the $90,000 salary in the example?",
+        "options": [
+          "35,000",
+          "40,000",
+          "45,000",
+          "90,000"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage says employers want to hire only 40,000 nurses at that salary.",
+        "source_quote": "then 45,000 people want to work as nurses, but employers want to hire only 40,000 nurses."
+      },
+      {
+        "stem": "Why do employers have an incentive to offer lower wages when there is excess supply of labor?",
+        "options": [
+          "Many applicants compete for each job opening, so employers can attract workers at lower pay",
+          "Employers cannot find enough qualified applicants",
+          "Government rules require wages to fall",
+          "Nurses demand lower wages when there are fewer jobs"
+        ],
+        "correct_index": 0,
+        "explanation": "With many applicants per opening, employers can hire at lower wages and still fill positions.",
+        "source_quote": "In a situation of excess supply in the labor market, with many applicants for every job opening, employers will have an incentive to offer lower wages than they otherwise would have."
+      },
+      {
+        "stem": "According to the passage, what happens to nurses' salary when it is above the equilibrium?",
+        "options": [
+          "It rises further above equilibrium",
+          "It stays fixed at the above-equilibrium level",
+          "It moves down toward equilibrium",
+          "It moves to equal the number of applicants"
+        ],
+        "correct_index": 2,
+        "explanation": "Employer incentives to offer lower wages push salary down toward equilibrium.",
+        "source_quote": "Nurses’ salary will move down toward equilibrium."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "In the passage's example, what is the situation in the nurse labor market when the salary is $90,000 per year?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Clear; passage states excess supply/surplus."
+    },
+    {
+      "stem": "How many nurses do employers want to hire at the $90,000 salary in the example?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 4,
+      "note": "45,000 is the tempting distractor; 40,000 is stated."
+    },
+    {
+      "stem": "Why do employers have an incentive to offer lower wages when there is excess supply of labor?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Answer supported by 'many applicants for every job opening'."
+    },
+    {
+      "stem": "According to the passage, what happens to nurses' salary when it is above the equilibrium?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Directly stated; distractors weak."
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "economics-2",
+  "subject": "Economics",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 8556,
+  "gen_cost_usd": 0.0134938,
+  "output": {
+    "questions": [
+      {
+        "stem": "What criticism of the economic approach to decision-making does the passage raise?",
+        "options": [
+          "It ignores the role of government in shaping individual choices.",
+          "It assumes people have more information and decide more carefully than they really do.",
+          "It relies on data that is too costly for economists to collect.",
+          "It treats shopping decisions as unimportant compared with national budgets."
+        ],
+        "correct_index": 1,
+        "explanation": "The passage says the approach seems to demand more information and care than people display; the other options introduce ideas not raised.",
+        "source_quote": "The economic approach to decision-making seems to require more information than most individuals possess and more careful decision-making than most individuals actually display."
+      },
+      {
+        "stem": "Why does the passage ask whether you or your friends draw a budget constraint before going to the mall?",
+        "options": [
+          "To illustrate that real people rarely make choices in the explicit, formal way the model describes",
+          "To show that shoppers deliberately avoid maximizing their utility",
+          "To prove that budget constraints cannot be applied to consumer choices",
+          "To suggest that shopping is a less rational activity than government budgeting"
+        ],
+        "correct_index": 0,
+        "explanation": "The question shows everyday behavior doesn't look like formal modeling; it doesn't claim people avoid maximizing or that models are inapplicable.",
+        "source_quote": "After all, do you or any of your friends draw a budget constraint and mutter to yourself about maximizing utility before you head to the shopping mall?"
+      },
+      {
+        "stem": "A student watches a family choose a new car by chatting, following hunches, and comparing a few prices, with no graphs or calculations. Which point from the passage does this example best match?",
+        "options": [
+          "Families make better decisions when they use graphs and formal calculations.",
+          "Car purchases are governed by production possibilities frontiers rather than budget constraints.",
+          "Real decisions tend to be messy and do not visibly resemble the tidy models economists draw.",
+          "Informal decisions show that people ignore their limited incomes."
+        ],
+        "correct_index": 2,
+        "explanation": "The passage contrasts messy real-world choices with neat budget constraints; the others add claims it doesn't make.",
+        "source_quote": "The messy ways in which people and societies operate somehow doesn’t look much like neat budget constraints or smoothly curving production possibilities frontiers."
+      },
+      {
+        "stem": "Which pairing correctly matches each decision-maker in the passage with the economic tool it is said not to resemble?",
+        "options": [
+          "Shoppers with production possibilities frontiers; Congress with budget constraints",
+          "Shoppers with production possibilities frontiers; Congress with utility curves",
+          "Shoppers with utility curves; Congress with budget constraints",
+          "Shoppers with budget constraints; Congress with production possibilities frontiers"
+        ],
+        "correct_index": 3,
+        "explanation": "Shoppers are linked to budget constraints and Congress to production possibilities frontiers; the first option reverses them.",
+        "source_quote": "Do members of the U.S. Congress contemplate production possibilities frontiers before they vote on the annual budget?"
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "What criticism of the economic approach to decision-making does the passage raise?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": ""
+    },
+    {
+      "stem": "Why does the passage ask whether you or your friends draw a budget constraint before going to the mall?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": ""
+    },
+    {
+      "stem": "A student watches a family choose a new car by chatting, following hunches, and comparing a few prices, with no graphs or calculations. Which point from the passage does this example best match?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Applies passage to a new example; fine."
+    },
+    {
+      "stem": "Which pairing correctly matches each decision-maker in the passage with the economic tool it is said not to resemble?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Passage mentions budget constraint for shoppers and PPF for Congress; utility only as maximizing."
+    }
+  ]
+}

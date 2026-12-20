@@ -1,0 +1,122 @@
+{
+  "id": "astronomy-2",
+  "subject": "Astronomy",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 8374,
+  "gen_cost_usd": 0.0128398,
+  "output": {
+    "questions": [
+      {
+        "stem": "Why does the text compare learning astronomy to learning a new language?",
+        "options": [
+          "Both require students to memorize a fixed vocabulary before any understanding can begin",
+          "Both are best learned by traveling to places where the subject is used daily",
+          "Both rely on grammar rules that stay the same across all topics",
+          "Both involve many unfamiliar terms that feel unmanageable at first but become easier with practice"
+        ],
+        "correct_index": 3,
+        "explanation": "The analogy is about initial overwhelm from new expressions that fades with practice; memorizing first is not claimed.",
+        "source_quote": "Learning astronomy is a little like learning a new language: at first it seems there are so many new expressions that you’ll never master them all, but with practice, you soon develop facility with them."
+      },
+      {
+        "stem": "A student finishes the chapter excited by the ideas but worried about how many new terms appeared. What does the text suggest about this reaction?",
+        "options": [
+          "It signals the student is unsuited to astronomy and should review the chapter before continuing",
+          "It means the chapter introduced too many topics and should have covered fewer",
+          "It is a mixed response that is expected for newcomers, and the worry should lessen with practice",
+          "It shows the excitement will fade as the vocabulary grows"
+        ],
+        "correct_index": 2,
+        "explanation": "The text describes mixed emotions as normal for newcomers and says facility develops with practice; it doesn't blame the chapter or predict fading excitement.",
+        "source_quote": "If you are new to astronomy, you have probably reached the end of our brief tour in this chapter with mixed emotions."
+      },
+      {
+        "stem": "According to the text, what is the best way to get past feeling overwhelmed by new astronomy vocabulary?",
+        "options": [
+          "Skip the unfamiliar terms until the ideas are understood",
+          "Keep using the terms and ideas until they become familiar",
+          "Read only the topics that seem most fascinating",
+          "Wait until a later chapter repeats the terms in a simpler form"
+        ],
+        "correct_index": 1,
+        "explanation": "The text says that with practice you develop facility; the other options are not suggested.",
+        "source_quote": "but with practice, you soon develop facility with them."
+      },
+      {
+        "stem": "Which pair of feelings does the text say a new student may have at the end of the chapter?",
+        "options": [
+          "Fascination with new ideas and feeling overwhelmed by the amount of new material",
+          "Boredom at the familiar material and confidence about the vocabulary",
+          "Frustration with the tour's length and eagerness to finish the course",
+          "Certainty about the topics and worry about the exams"
+        ],
+        "correct_index": 0,
+        "explanation": "The text names fascination/eagerness to learn more and being overwhelmed by the number of topics and new words.",
+        "source_quote": "On the one hand, you may be fascinated by some of the new ideas you’ve read about and you may be eager to learn more."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "Why does the text compare learning astronomy to learning a new language?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": ""
+    },
+    {
+      "stem": "A student finishes the chapter excited by the ideas but worried about how many new terms appeared. What does the text suggest about this reaction?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Passage implies worry lessens with practice; fine."
+    },
+    {
+      "stem": "According to the text, what is the best way to get past feeling overwhelmed by new astronomy vocabulary?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "'Practice' is paraphrased as keep using terms; reasonable."
+    },
+    {
+      "stem": "Which pair of feelings does the text say a new student may have at the end of the chapter?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Distractors are clearly off-passage."
+    }
+  ]
+}

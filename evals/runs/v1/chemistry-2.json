@@ -1,0 +1,122 @@
+{
+  "id": "chemistry-2",
+  "subject": "Chemistry",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 5774,
+  "gen_cost_usd": 0.0109608,
+  "output": {
+    "questions": [
+      {
+        "stem": "What does the term \"atomos,\" used by Leucippus and Democritus, mean?",
+        "options": [
+          "Indivisible",
+          "Moving particle",
+          "Fundamental element",
+          "Infinitely divisible"
+        ],
+        "correct_index": 0,
+        "explanation": "The passage says atomos derives from the Greek word for \"indivisible.\"",
+        "source_quote": "a term derived from the Greek word for “indivisible.”"
+      },
+      {
+        "stem": "According to Leucippus and Democritus, how did atoms differ from one another?",
+        "options": [
+          "In shape and size",
+          "In whether they could move",
+          "In being fire, earth, air, or water",
+          "In whether they could be divided"
+        ],
+        "correct_index": 0,
+        "explanation": "The passage states atoms differed in shape and size.",
+        "source_quote": "They thought of atoms as moving particles that differed in shape and size, and which could join together."
+      },
+      {
+        "stem": "How did Aristotle's view of matter differ from that of Democritus?",
+        "options": [
+          "Aristotle held that matter was made of four elements and could be infinitely divided",
+          "Aristotle held that matter was made of indivisible particles that could join together",
+          "Aristotle proved his view through experiments",
+          "Aristotle believed matter was made of fire only"
+        ],
+        "correct_index": 0,
+        "explanation": "Aristotle and others said matter combined four elements and was infinitely divisible, unlike the atomists' finite particles.",
+        "source_quote": "Later, Aristotle and others came to the conclusion that matter consisted of various combinations of the four “elements”—fire, earth, air, and water—and could be infinitely divided."
+      },
+      {
+        "stem": "What does the passage say about how the Greek philosophers approached their ideas about atoms and elements?",
+        "options": [
+          "They treated them as philosophical concepts and apparently never tested them experimentally",
+          "They confirmed them through careful experiments",
+          "They rejected them as unscientific",
+          "They tested them only with fire and water"
+        ],
+        "correct_index": 0,
+        "explanation": "The passage notes they apparently never considered experiments to test their ideas.",
+        "source_quote": "Interestingly, these philosophers thought about atoms and “elements” as philosophical concepts, but apparently never considered performing experiments to test their ideas."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "What does the term \"atomos,\" used by Leucippus and Democritus, mean?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": ""
+    },
+    {
+      "stem": "According to Leucippus and Democritus, how did atoms differ from one another?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": ""
+    },
+    {
+      "stem": "How did Aristotle's view of matter differ from that of Democritus?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Option D is silly; others are easily eliminated."
+    },
+    {
+      "stem": "What does the passage say about how the Greek philosophers approached their ideas about atoms and elements?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Distractors are easy to dismiss."
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "chemistry-5",
+  "subject": "Chemistry",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 12584,
+  "gen_cost_usd": 0.0258079,
+  "output": {
+    "questions": [
+      {
+        "stem": "In a stadium wave, what exactly travels around the stadium?",
+        "options": [
+          "The fans themselves, who run along the rows",
+          "A group of fans who swap seats with neighbors",
+          "Air pushed along by the fans' raised arms",
+          "Energy and a pattern of motion passed from section to section"
+        ],
+        "correct_index": 3,
+        "explanation": "The wave carries a pattern/energy while fans stay put; the tempting option about fans moving contradicts the stated point that no fan travels.",
+        "source_quote": "none of the fans actually travel with the wave-they all stay in or above their seats."
+      },
+      {
+        "stem": "A cork floats on a pond. A pebble is dropped nearby and ripples pass the cork. What would the described ideas about waves predict the cork does?",
+        "options": [
+          "Gets carried steadily outward to the pond's edge",
+          "Moves away from the pebble faster than the ripples",
+          "Stays roughly where it is while the ripples move past",
+          "Sinks because the wave takes energy from it"
+        ],
+        "correct_index": 2,
+        "explanation": "Matter stays essentially in place as the wave passes; carrying the cork outward confuses wave motion with matter transport.",
+        "source_quote": "kinetic energy is transferred through matter (the rope, water, or air) while the matter remains essentially in place."
+      },
+      {
+        "stem": "Which best describes what a wave accomplishes?",
+        "options": [
+          "It moves energy between points via a periodic disturbance",
+          "It moves matter from one location to another",
+          "It creates energy at the point where it ends",
+          "It keeps a medium perfectly still"
+        ],
+        "correct_index": 0,
+        "explanation": "A wave is a periodic movement that carries energy; the matter-moving option is the common misconception.",
+        "source_quote": "A wave is an oscillation or periodic movement that can transport energy from one point in space to another."
+      },
+      {
+        "stem": "How does thunder fit the description of a wave?",
+        "options": [
+          "Lightning sends bits of air for miles, which then strike listeners' ears",
+          "Lightning's rapid air expansion produces sound waves that carry energy through the air over long distances",
+          "Thunder is light energy traveling through empty space",
+          "Thunder is a rope-like vibration in the ground beneath the strike"
+        ],
+        "correct_index": 1,
+        "explanation": "Expanding air generates sound waves that travel outward through air; the option about air traveling to the listener reverses the matter-stays-in-place idea.",
+        "source_quote": "the expansion of air that accompanies a lightning strike generates sound waves (thunder) that can travel outward for several miles."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "In a stadium wave, what exactly travels around the stadium?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Passage implies energy/pattern travels, not fans; 'pattern of motion' slightly beyond text but fine."
+    },
+    {
+      "stem": "A cork floats on a pond. A pebble is dropped nearby and ripples pass the cork. What would the described ideas about waves predict the cork does?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 4,
+      "note": "Requires applying the matter-stays-in-place idea to a new case; fine."
+    },
+    {
+      "stem": "Which best describes what a wave accomplishes?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Directly from the definition."
+    },
+    {
+      "stem": "How does thunder fit the description of a wave?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Option B is much longer and more detailed than the others, which gives it away."
+    }
+  ]
+}

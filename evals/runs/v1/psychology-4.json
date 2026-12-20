@@ -1,0 +1,122 @@
+{
+  "id": "psychology-4",
+  "subject": "Psychology",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 5814,
+  "gen_cost_usd": 0.0108968,
+  "output": {
+    "questions": [
+      {
+        "stem": "According to the passage, how is hypnosis best defined?",
+        "options": [
+          "A state of deep sleep with no awareness of surroundings",
+          "A state of extreme self-focus and attention in which minimal attention is given to external stimuli",
+          "A state of heightened attention to external stimuli",
+          "A state of complete memory loss induced by a clinician"
+        ],
+        "correct_index": 1,
+        "source_quote": "Hypnosis is a state of extreme self-focus and attention in which minimal attention is given to external stimuli.",
+        "explanation": "The passage defines hypnosis as extreme self-focus with minimal attention to external stimuli."
+      },
+      {
+        "stem": "What techniques might a clinician use in a therapeutic setting to alter a patient's thoughts and perceptions?",
+        "options": [
+          "Relaxation and suggestion",
+          "Medication and surgery",
+          "Sensory overload and repetition",
+          "Confrontation and debate"
+        ],
+        "correct_index": 0,
+        "source_quote": "In the therapeutic setting, a clinician may use relaxation and suggestion in an attempt to alter the thoughts and perceptions of a patient.",
+        "explanation": "The passage names relaxation and suggestion as the clinician's tools."
+      },
+      {
+        "stem": "For which individuals is hypnosis described as potentially very effective?",
+        "options": [
+          "Those who are highly skeptical of therapy",
+          "Those who are especially open to the power of suggestion",
+          "Those who have difficulty relaxing",
+          "Those with brain injuries"
+        ],
+        "correct_index": 1,
+        "source_quote": "For individuals who are especially open to the power of suggestion, hypnosis can prove to be a very effective technique,",
+        "explanation": "Effectiveness is tied to openness to suggestion."
+      },
+      {
+        "stem": "What did brain imaging studies show about hypnotic states?",
+        "options": [
+          "They produce no measurable change in the brain",
+          "They affect only the visual cortex",
+          "They are associated with global changes in brain functioning",
+          "They match the brain activity of normal sleep"
+        ],
+        "correct_index": 2,
+        "source_quote": "brain imaging studies have demonstrated that hypnotic states are associated with global changes in brain functioning",
+        "explanation": "The passage says imaging linked hypnosis to global changes in brain functioning."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "According to the passage, how is hypnosis best defined?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Distractors are obviously wrong; 'best defined' is slightly odd wording."
+    },
+    {
+      "stem": "What techniques might a clinician use in a therapeutic setting to alter a patient's thoughts and perceptions?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Distractors are clearly unrelated to the passage."
+    },
+    {
+      "stem": "For which individuals is hypnosis described as potentially very effective?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Wrong options are easily dismissed."
+    },
+    {
+      "stem": "What did brain imaging studies show about hypnotic states?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Distractors are implausible; answer is verbatim from the passage."
+    }
+  ]
+}

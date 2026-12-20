@@ -1,0 +1,122 @@
+{
+  "id": "chemistry-4",
+  "subject": "Chemistry",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 8730,
+  "gen_cost_usd": 0.0138278,
+  "output": {
+    "questions": [
+      {
+        "stem": "Why do scientists sort chemical interactions into categories such as precipitation and acid-base reactions?",
+        "options": [
+          "Each category corresponds to a different kind of laboratory equipment that must be used",
+          "Chemical substances can only interact in exactly three ways, so categories are unavoidable",
+          "Recognizing recurring patterns of reactivity makes the wide variety of interactions easier to organize and understand",
+          "Categories allow scientists to predict the exact speed of every reaction"
+        ],
+        "correct_index": 2,
+        "explanation": "Classification is a convenience (or necessity) for handling varied interactions by common patterns; the others invent unsupported reasons or overstate the three types.",
+        "source_quote": "Faced with a wide range of varied interactions between chemical substances, scientists have likewise found it convenient (or even necessary) to classify chemical interactions by identifying common patterns of reactivity."
+      },
+      {
+        "stem": "What role does the comparison to human interactions (communicating, fighting) play in the discussion of chemical reactions?",
+        "options": [
+          "It shows that chemical substances behave with intention like people do",
+          "It illustrates that varied interactions can be grouped by shared patterns, as chemical ones are",
+          "It argues that human behavior is best explained by chemical reactions",
+          "It establishes that fighting is a type of chemical reaction"
+        ],
+        "correct_index": 1,
+        "explanation": "The analogy is about classifying by common patterns; the others misread it as literal or causal.",
+        "source_quote": "Humans interact with one another in various and complex ways, and we classify these interactions according to common patterns of behavior."
+      },
+      {
+        "stem": "A student says, \"Exchanging information and exchanging blows are both just 'interacting,' so grouping them separately is pointless.\" Which response best fits the reasoning in the text?",
+        "options": [
+          "Agreed, since classification only matters for chemical substances",
+          "Agreed, because both involve humans and so share the same behavior pattern",
+          "Disagree, because fighting requires fists or feet while communication requires chemicals",
+          "Disagree, because the two interactions follow different common patterns of behavior and are labeled accordingly"
+        ],
+        "correct_index": 3,
+        "explanation": "Humans classify interactions by distinct behavior patterns, e.g., communicating vs. fighting; the others ignore this or invent claims.",
+        "source_quote": "When two humans exchange information, we say they are communicating. When they exchange blows with their fists or feet, we say they are fighting."
+      },
+      {
+        "stem": "Which set lists the three types of chemical reactions this module introduces?",
+        "options": [
+          "Precipitation, acid-base, and oxidation-reduction",
+          "Combustion, decomposition, and synthesis",
+          "Precipitation, combustion, and acid-base",
+          "Oxidation-reduction, synthesis, and neutralization"
+        ],
+        "correct_index": 0,
+        "explanation": "The module names precipitation, acid-base, and oxidation-reduction; other options mix in unlisted reaction types.",
+        "source_quote": "This module will provide an introduction to three of the most prevalent types of chemical reactions: precipitation, acid-base, and oxidation-reduction."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "Why do scientists sort chemical interactions into categories such as precipitation and acid-base reactions?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Clear; distractors are obviously off."
+    },
+    {
+      "stem": "What role does the comparison to human interactions (communicating, fighting) play in the discussion of chemical reactions?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Distractors are silly overreaches."
+    },
+    {
+      "stem": "A student says, \"Exchanging information and exchanging blows are both just 'interacting,' so grouping them separately is pointless.\" Which response best fits the reasoning in the text?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Slightly inferential but fits the passage's analogy; wrong options are weak."
+    },
+    {
+      "stem": "Which set lists the three types of chemical reactions this module introduces?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Direct recall; the other sets are plausible but contradict the passage."
+    }
+  ]
+}

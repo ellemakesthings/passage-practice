@@ -1,0 +1,122 @@
+{
+  "id": "us-history-4",
+  "subject": "U.S. History",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 6006,
+  "gen_cost_usd": 0.0111248,
+  "output": {
+    "questions": [
+      {
+        "stem": "Why did the colonies have to import the goods taxed by the Townshend Revenue Act?",
+        "options": [
+          "Parliament banned colonial manufacturing of them",
+          "They lacked the manufacturing base to produce them",
+          "They were too expensive to make locally",
+          "Colonists preferred British goods to local ones"
+        ],
+        "correct_index": 1,
+        "explanation": "The passage says the colonies did not have the manufacturing base to produce these goods.",
+        "source_quote": "These British goods had to be imported, since the colonies did not have the manufacturing base to produce them."
+      },
+      {
+        "stem": "Which of the following items was taxed under the Townshend Revenue Act of 1767?",
+        "options": [
+          "Sugar",
+          "Glass",
+          "Molasses",
+          "Newspapers"
+        ],
+        "correct_index": 1,
+        "explanation": "Glass is listed among the taxed items; the others are not mentioned.",
+        "source_quote": "The Townshend Revenue Act of 1767 placed duties on various consumer items like paper, paint, lead, tea, and glass."
+      },
+      {
+        "stem": "Why did Townshend hope the new duties would not anger the colonists?",
+        "options": [
+          "The duties were external taxes rather than internal ones like the Stamp Act",
+          "The revenue would be spent in the colonies",
+          "The duties applied only to luxury goods",
+          "The colonists were represented in Parliament"
+        ],
+        "correct_index": 0,
+        "explanation": "Townshend thought external taxes would be more acceptable than internal ones like the Stamp Act.",
+        "source_quote": "Townshend hoped the new duties would not anger the colonists because they were external taxes, not internal ones like the Stamp Act."
+      },
+      {
+        "stem": "According to Benjamin Franklin's 1766 statement, what was the basis for colonial objection to internal taxes?",
+        "options": [
+          "They were higher than duties on commerce",
+          "They were collected by customs officers",
+          "The colonies were not represented in Parliament",
+          "They applied only to imported goods"
+        ],
+        "correct_index": 2,
+        "explanation": "Franklin said Parliament had no right to lay internal taxes because the colonists were not represented there.",
+        "source_quote": "“I never heard any objection to the right of laying duties to regulate commerce; but a right to lay internal taxes was never supposed to be in parliament, as we are not represented there.”"
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "Why did the colonies have to import the goods taxed by the Townshend Revenue Act?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Distractors are unsupported by passage but plausible-ish."
+    },
+    {
+      "stem": "Which of the following items was taxed under the Townshend Revenue Act of 1767?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Glass is listed; sugar and molasses are plausible but from the Sugar Act."
+    },
+    {
+      "stem": "Why did Townshend hope the new duties would not anger the colonists?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Distractor D contradicts the passage's no-representation point."
+    },
+    {
+      "stem": "According to Benjamin Franklin's 1766 statement, what was the basis for colonial objection to internal taxes?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Straightforward from Franklin quote."
+    }
+  ]
+}

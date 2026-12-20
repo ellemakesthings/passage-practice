@@ -1,0 +1,122 @@
+{
+  "id": "us-history-2",
+  "subject": "U.S. History",
+  "version": "v2",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 8953,
+  "gen_cost_usd": 0.0139858,
+  "output": {
+    "questions": [
+      {
+        "stem": "What did the practical conditions of colonial life in the Americas do to the use of unfree labor?",
+        "options": [
+          "They discouraged slavery, because colonists preferred to attract free settlers with the promise of treasure.",
+          "They pushed colonizers toward slavery and forced labor, mainly because workers were badly needed.",
+          "They made forced labor unnecessary, since the land's wealth could be gathered without much work.",
+          "They limited slavery to a few regions, leaving most of the Americas dominated by free labor."
+        ],
+        "correct_index": 1,
+        "explanation": "Life in the Americas, especially the labor shortage, drove slavery; the treasure option reverses this by assuming wealth removed the need for workers.",
+        "source_quote": "However, the realities of life in the Americas—violence, exploitation, and particularly the need for workers—were soon driving the practice of slavery and forced labor."
+      },
+      {
+        "stem": "Why did European nations feel pressure to establish colonies in the Americas?",
+        "options": [
+          "Founding colonies tied into a nation's prestige, so no country wanted to fall behind rivals.",
+          "Colonies were seen as a way to end violence and exploitation at home.",
+          "Colonies were needed to supply plants and animals that Europe lacked.",
+          "Promoters wanted to spread freedom to the people living in the Americas."
+        ],
+        "correct_index": 0,
+        "explanation": "National glory and honor were bound up with colonies and rivalry; the exchange of plants and animals was a consequence, not the motive.",
+        "source_quote": "Burnishing national glory and honor became entwined with carving out colonies, and no nation wanted to be left behind."
+      },
+      {
+        "stem": "Which example best illustrates the Columbian Exchange as described?",
+        "options": [
+          "Spanish ships carrying silver from American mines to European markets.",
+          "Enslaved laborers being forced to work on colonial plantations.",
+          "A European disease spreading among people in the Americas, while an American crop is carried to Europe.",
+          "A European monarch granting a charter to a colonizing company."
+        ],
+        "correct_index": 2,
+        "explanation": "The exchange involved plants, animals, and diseases moving in both directions; silver, slavery, and charters are not those categories.",
+        "source_quote": "The Columbian Exchange, in which Europeans transported plants, animals, and diseases across the Atlantic in both directions, also left a lasting impression on the Americas."
+      },
+      {
+        "stem": "How does the reality of colonial life compare with the image painted by promoters of colonization?",
+        "options": [
+          "Promoters warned of hardship, yet colonists found easy wealth and widespread freedom.",
+          "Promoters and colonists agreed that slavery was needed to harvest the treasures.",
+          "Promoters stressed freedom, while colonists mostly experienced the Columbian Exchange.",
+          "Promoters described a land of abundant riches, yet daily life involved violence, exploitation, and forced labor."
+        ],
+        "correct_index": 3,
+        "explanation": "Promoters claimed overflowing treasures, but realities included violence and forced labor; the second option reverses the contrast.",
+        "source_quote": "European promoters of colonization claimed the Americas overflowed with a wealth of treasures."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "What did the practical conditions of colonial life in the Americas do to the use of unfree labor?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Fine; 'mainly' slightly strong but passage says particularly the need for workers."
+    },
+    {
+      "stem": "Why did European nations feel pressure to establish colonies in the Americas?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Passage says national glory and honor entwined with colonies and no nation wanted to be left behind."
+    },
+    {
+      "stem": "Which example best illustrates the Columbian Exchange as described?",
+      "key": "C",
+      "judge_answer": "C",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 3,
+      "note": "Exchange defined as plants, animals, diseases both directions; C matches."
+    },
+    {
+      "stem": "How does the reality of colonial life compare with the image painted by promoters of colonization?",
+      "key": "D",
+      "judge_answer": "D",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Passage supports contrast between promoted wealth and harsh realities."
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "economics-2",
+  "subject": "Economics",
+  "version": "v1",
+  "model": "claude-sonnet-5-5",
+  "backend": "claude-cli",
+  "gen_ms": 7312,
+  "gen_cost_usd": 0.0118268,
+  "output": {
+    "questions": [
+      {
+        "stem": "According to the passage, what is a common criticism of the economic approach to decision-making?",
+        "options": [
+          "It requires more information and more careful decision-making than most people actually have or display",
+          "It ignores the role of government in the economy",
+          "It focuses only on shopping decisions made at malls",
+          "It assumes that people have unlimited budgets"
+        ],
+        "correct_index": 0,
+        "source_quote": "The economic approach to decision-making seems to require more information than most individuals possess and more careful decision-making than most individuals actually display.",
+        "explanation": "The opening sentence states the approach seems to demand more information and care than people possess or show."
+      },
+      {
+        "stem": "Why does the author ask whether you or your friends draw a budget constraint before heading to the shopping mall?",
+        "options": [
+          "To show that most shoppers carefully calculate their utility",
+          "To suggest that real people rarely make decisions by explicitly using economic models",
+          "To explain how to graph a budget constraint",
+          "To argue that shopping is not an economic activity"
+        ],
+        "correct_index": 1,
+        "source_quote": "After all, do you or any of your friends draw a budget constraint and mutter to yourself about maximizing utility before you head to the shopping mall?",
+        "explanation": "The rhetorical question implies people don't formally model choices, illustrating the criticism."
+      },
+      {
+        "stem": "What point is the author making by asking whether members of Congress contemplate production possibilities frontiers before voting on the budget?",
+        "options": [
+          "Congress members are trained to use production possibilities frontiers",
+          "Societies, like individuals, often make choices without explicitly using economic models",
+          "Production possibilities frontiers are only relevant to businesses",
+          "The federal budget does not involve trade-offs"
+        ],
+        "correct_index": 1,
+        "source_quote": "Do members of the U.S. Congress contemplate production possibilities frontiers before they vote on the annual budget?",
+        "explanation": "The example extends the criticism from individuals to societies and governments."
+      },
+      {
+        "stem": "How does the passage characterize the way people and societies actually operate compared with economic models?",
+        "options": [
+          "Neat and smoothly curving, just like the models",
+          "Messy, and not much like neat budget constraints or smooth production possibilities frontiers",
+          "Completely irrational and unpredictable",
+          "Identical to the models but on a larger scale"
+        ],
+        "correct_index": 1,
+        "source_quote": "The messy ways in which people and societies operate somehow doesn’t look much like neat budget constraints or smoothly curving production possibilities frontiers.",
+        "explanation": "The passage contrasts real-world messiness with the neat, smooth models."
+      }
+    ]
+  },
+  "checks": {
+    "ok": true,
+    "count": 4,
+    "perQuestion": [
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      },
+      {
+        "ok": true,
+        "issues": []
+      }
+    ],
+    "issues": []
+  },
+  "judge": [
+    {
+      "stem": "According to the passage, what is a common criticism of the economic approach to decision-making?",
+      "key": "A",
+      "judge_answer": "A",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Passage says 'seems to require'; 'criticism' framing is fine. Distractors are clearly off-topic."
+    },
+    {
+      "stem": "Why does the author ask whether you or your friends draw a budget constraint before heading to the shopping mall?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Distractors are weak, though A is a mild inversion."
+    },
+    {
+      "stem": "What point is the author making by asking whether members of Congress contemplate production possibilities frontiers before voting on the budget?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Distractors are mostly silly; the answer is clearly implied."
+    },
+    {
+      "stem": "How does the passage characterize the way people and societies actually operate compared with economic models?",
+      "key": "B",
+      "judge_answer": "B",
+      "key_agrees": true,
+      "answerable_from_passage": true,
+      "distractor_plausibility": 2,
+      "note": "Nearly restates the passage; A and D are obviously wrong."
+    }
+  ]
+}
