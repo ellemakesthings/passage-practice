@@ -3,3 +3,6 @@ node_modules/
 .env.*
 evals/runs/*/raw/
 .DS_Store
+
+# global gitignore has Icon? which also swallows icons/
+!icons/
