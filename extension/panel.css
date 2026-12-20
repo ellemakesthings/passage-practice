@@ -73,8 +73,8 @@ main { padding: 16px; }
 }
 .q.approved { border-color: #9fceb6; box-shadow: inset 3px 0 0 var(--ok); }
 .q.busy { opacity: 0.55; pointer-events: none; }
-.q-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
-.num { font-size: 11px; font-weight: 650; color: var(--mute); letter-spacing: 0.06em; text-transform: uppercase; }
+.q-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
+.num { flex-shrink: 0; white-space: nowrap; padding-top: 2px; font-size: 11px; font-weight: 650; color: var(--mute); letter-spacing: 0.06em; text-transform: uppercase; }
 .flags { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
 .flag { font-size: 11px; padding: 2px 7px; border-radius: 999px; background: var(--ok-bg); color: var(--ok); white-space: nowrap; }
 .flag.warn { background: var(--warn-bg); color: var(--warn); }

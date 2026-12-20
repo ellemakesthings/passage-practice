@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Passage → Practice · showcase</title>
+<style>
+  html,body{margin:0;height:100%}
+  body{display:grid;grid-template-columns:1fr 400px;max-width:1180px;margin:0 auto;box-shadow:0 0 0 1px #d9d9d2;background:#fff;font:17px/1.7 Georgia,"Source Serif 4",serif;color:#222}
+  .page{overflow:hidden;padding:56px 64px;border-right:1px solid #d9d9d2}
+  .crumbs{font:13px/1.4 -apple-system,sans-serif;color:#777;margin-bottom:18px}
+  h1{font:700 30px/1.2 -apple-system,sans-serif;margin:0 0 22px;letter-spacing:-.01em}
+  p{max-width:62ch;margin:0 0 18px}
+  mark{background:#b4d5fe;color:inherit}
+  .menu{position:absolute;font:13px/1 -apple-system,sans-serif;background:#fff;border:1px solid #ccc;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.14);padding:5px 0;width:250px}
+  .menu div{padding:7px 14px;color:#222}.menu .hl{background:#1a73e8;color:#fff}.menu hr{border:0;border-top:1px solid #e5e5e5;margin:4px 0}
+    .ph{height:12px;background:#ececE6;border-radius:6px;margin:0 0 14px;max-width:62ch}
+  iframe{border:0;width:400px;height:100%}
+</style></head><body>
+<div class="page" style="position:relative">
+  <div class="crumbs">Psychology 2e · 2.3 Analyzing Findings</div>
+  <h1>Correlational Research</h1>
+  <p id="p"></p>
+  <div class="ph"></div><div class="ph"></div><div class="ph" style="width:70%"></div>
+  <div class="menu" style="left:330px;top:300px"><div>Copy</div><div>Search Google for “Correlation means…”</div><hr><div>Print…</div><hr><div class="hl">Make practice questions</div><div>Inspect</div></div>
+</div>
+<iframe src="/extension/panel.html?sample=psychology-2&approve=0,2"></iframe>
+<script>
+fetch("/evals/passages.json").then(r=>r.json()).then(d=>{const p=d.find(x=>x.id==="psychology-2");document.getElementById("p").innerHTML="<mark>"+p.text+"</mark>";});
+</script>
+</body></html>

@@ -143,7 +143,7 @@ table{border-collapse:collapse;width:100%;background:#fff;border:1px solid var(-
 h2{font-size:17px;margin:36px 0 8px}ul{padding-left:18px}li{margin:0 0 10px}small{color:var(--mute)}.foot{color:var(--mute);font-size:13px}
 </style></head><body><main>
 <h1>Passage → Practice · eval report</h1>
-<p class="lede">${ids.length} OpenStax passages, ${M[0]?.questions ?? 0}+ questions per version. Generator and judge: ${esc(model)} via ${backend === "api" ? "the Anthropic API" : "claude -p"}. One run each, so treat small gaps as noise.</p>
+<p class="lede">${ids.length} OpenStax passages, ${M[0]?.questions ?? 0} questions per version. Generator and judge: ${esc(model)} via ${backend === "api" ? "the Anthropic API" : "claude -p"}. One run each, so treat small gaps as noise.</p>
 <h2>Ready to hand out</h2>${bars}
 ${mdTable(["Metric", ...versions.map((v) => PROMPTS[v].label)], rows.map(([l, f]) => [l, ...M.map(f)]))}
 <p class="foot">Ready to hand out = correct and settled, distractor plausibility 3+, key not the giveaway longest option. Correct and settled = every format check, the judge's blind answer matches the key, and the passage alone settles it. Longest option = key more than 25% longer than every other option.</p>
